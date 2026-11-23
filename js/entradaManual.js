@@ -124,13 +124,55 @@ document.addEventListener('click', element => {
     if(form.reportValidity()) {
         if(estoque.startsWith(',') && estoque.length === 1) return
         
-        //Tratando valores do input de estoque
-        let qtdZero = [...novoEstoque.value.replace(',', '')].every(value => value == 0)
+        /*==Tratando valores do input de estoque==*/
+        
+        //tratando o zero para valor sem virgula
+        if(!String(novoEstoque.value).includes(',')) {
+            let estoqueInArray = [...novoEstoque.value]
+        
+            if(estoqueInArray.every(value => value == 0)) {
+                novoEstoque.value = 0
 
-        if(qtdZero) { //Para zero
-            novoEstoque.value = 0
+            } else {
+                while(estoqueInArray[0] == 0) {
+                    estoqueInArray.shift()
+                }
 
-        } else if(novoEstoque.value.startsWith(',')) { //Para virgula no início
+                novoEstoque.value = estoqueInArray.join('')
+            }
+        }
+
+        //tratando o zero para valor com virgula
+        if(String(novoEstoque.value).includes(',')) {
+            let allValueZero = [...novoEstoque.value.replace(',', '')].every(value => value == 0)
+            let estoqueInArray = [...novoEstoque.value]
+        
+            if(allValueZero) {
+                novoEstoque.value = 0
+
+           //Para virgula no final     
+           } else if(novoEstoque.value.endsWith(',')) {
+                estoqueInArray.pop()
+
+                while(estoqueInArray[0] == 0) {
+                    estoqueInArray.shift()
+                }
+
+                novoEstoque.value = estoqueInArray.join('')
+
+            //Para virgula no início    
+            } else if(novoEstoque.value.startsWith(',')) {
+
+               
+            }
+        }
+    
+
+        
+
+        /*
+        //Para vírgula
+        if(novoEstoque.value.startsWith(',')) { //Para virgula no início
 
             novoEstoque.value = String(novoEstoque.value.padStart(
                 novoEstoque.value.length + 1, '0'
@@ -139,9 +181,10 @@ document.addEventListener('click', element => {
         } else if (novoEstoque.value.endsWith(',')) { //Para virgula no final
             novoEstoque.value = novoEstoque.value.slice(0, -1)
         } 
-
+*/
 
        console.log(novoEstoque.value)
+    
         //form.submit()
     }
     novoEstoque.value = ''
