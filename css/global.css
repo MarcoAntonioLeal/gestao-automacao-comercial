@@ -166,6 +166,14 @@ input, select {
     border: 1px solid var(--cor-14);
 }
 
+textarea {
+    padding: 5px;
+    resize: none;
+    outline: none;
+    text-transform: uppercase;
+    color: inherit;
+}
+
 /*====Tabela====*/
 table {
     white-space: nowrap;

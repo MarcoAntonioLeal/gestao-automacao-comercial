@@ -95,13 +95,6 @@ input#descricao {min-width: 60%;}
     }
 }
 
-textarea {
-    resize: none;
-    outline: none;
-    text-transform: uppercase;
-    color: inherit;
-}
-
 
 /*====Fornecedores====*/
 .fornecedores > select {
