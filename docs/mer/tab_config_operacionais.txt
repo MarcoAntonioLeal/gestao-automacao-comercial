@@ -1,5 +1,5 @@
 CREATE TABLE config_operacionais (
-	id INTEGER PRIMARY KEY CHECK,
+	id INTEGER PRIMARY KEY,
 	data_criacao TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
 	criado_por INTEGER NOT NULL,
 	data_atualizacao TEXT, 

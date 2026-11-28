@@ -31,6 +31,6 @@ Armazenar os dados operacionais referentes à abertura e ao fechamento dos caixa
 ## Observações Técnicas
 
 * A tabela possui duas formas de identificação: o ID para as regras internas do banco de dados e o código para as regras de negócio do sistema.
-* A coluna codigo dos caixas será gerada no formato X0001, com incremento sequencial de uma unidade (X0002, X0003, X0004 e assim por diante).
+* A coluna codigo dos caixas será gerada no formato X00001, com incremento sequencial de uma unidade (X00002, X00003, X00004 e assim por diante).
 * A data de fechamento será registrada automaticamente pelo backend no momento do encerramento do caixa.
 * Os campos do tipo código deverão receber tratamento de remoção de espaços em branco antes e depois do conteúdo (trim).

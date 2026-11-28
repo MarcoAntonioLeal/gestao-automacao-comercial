@@ -37,7 +37,7 @@ Cadastro e gerenciamento dos usuários do sistema.
 ## Observações Técnicas
 
 * A tabela possui duas formas de identificação: o ID para as regras internas do banco de dados e o código para as regras de negócio do sistema.
-* A coluna codigo dos usuários será gerada no formato U0001, com incremento sequencial de uma unidade (U0002, U0003, U0004 e assim por diante).
+* A coluna codigo dos usuários será gerada no formato U0001, com incremento sequencial de uma unidade (U00002, U00003, U00004 e assim por diante).
 * Durante a instalação do sistema será criado automaticamente o usuário MASTER.
 * O usuário MASTER possuirá senha armazenada com hash e não poderá ser editado ou selecionado por outros usuários do sistema.
 * Somente o próprio usuário MASTER poderá alterar suas informações.

@@ -30,7 +30,7 @@ Armazenar o histórico das movimentações realizadas nos caixas da empresa.
 ## Observações Técnicas
 
 * A tabela possui duas formas de identificação: o ID para as regras internas do banco de dados e o código para as regras de negócio do sistema.
-* A coluna codigo das movimentações será gerada no formato M0001, com incremento sequencial de uma unidade (M0002, M0003, M0004 e assim por diante).
+* A coluna codigo das movimentações será gerada no formato M00001, com incremento sequencial de uma unidade (M00002, M00003, M00004 e assim por diante).
 * A coluna valor será armazenada no banco de dados como INTEGER, utilizando a estratégia de multiplicação por 100 para evitar problemas de precisão em operações monetárias.
 * Os campos do tipo código deverão receber tratamento de remoção de espaços em branco antes e depois do conteúdo (trim).
 * Todos os campos do tipo texto deverão ser armazenados em letras maiúsculas (uppercase).

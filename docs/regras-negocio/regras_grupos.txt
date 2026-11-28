@@ -28,7 +28,7 @@ Cadastro e gerenciamento dos grupos de produtos do sistema.
 ## Observações Técnicas
 
 * A tabela possui duas formas de identificação: o ID para as regras internas do banco de dados e o código para as regras de negócio do sistema.
-* A coluna codigo dos grupos será gerada no formato G0001, com incremento sequencial de uma unidade (G0002, G0003, G0004 e assim por diante).
+* A coluna codigo dos grupos será gerada no formato G00001, com incremento sequencial de uma unidade (G00002, G00003, G00004 e assim por diante).
 * Todos os campos deverão receber tratamento de remoção de espaços em branco antes e depois dos dados (trim).
 * Todos os campos deverão receber tratamento para armazenamento em letras maiúsculas (uppercase).
 * Os limites definidos nos CHECK(length()) deverão permanecer sincronizados com os limites configurados nos campos do frontend.

@@ -31,7 +31,7 @@ Cadastro e gerenciamento das entradas de notas por xml.
 ## Observações Técnicas
 
 * A tabela possui duas formas de identificação: o ID para as regras internas do banco de dados e o código para as regras de negócio do sistema.
-* A coluna codigo das entradas por nota será gerada no formato N0001, com incremento sequencial de uma unidade (N0002, N0003, N0004 e assim por diante).
+* A coluna codigo das entradas por nota será gerada no formato N00001, com incremento sequencial de uma unidade (N00002, N00003, N00004 e assim por diante).
 * Os valores das colunas valor_total serão armazenados no banco de dados como INTEGER, utilizando a estratégia de multiplicação por 100 para evitar problemas de precisão com valores monetários.
 * Todos os campos deverão receber tratamento de remoção de espaços em branco antes e depois dos dados (trim).
 * Todos os campos deverão receber tratamento para armazenamento em letras maiúsculas (uppercase).

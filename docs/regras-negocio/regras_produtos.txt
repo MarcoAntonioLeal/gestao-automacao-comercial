@@ -26,7 +26,7 @@ Cadastro e gerenciamento dos produtos do sistema.
 * O campo grupo_id referencia a tabela de grupos através de chave estrangeira.
 * A chave estrangeira de grupo utiliza a configuração ON DELETE SET NULL, permitindo a exclusão do grupo sem excluir os produtos associados.
 * Quando um grupo for excluído, os produtos vinculados permanecerão cadastrados e terão o campo grupo_id definido como NULL.
-* O campo unidade_venda_id referencia a tabela de unidades de venda por meio de chave estrangeira
+* O campo un_venda_id referencia a tabela de unidades de venda por meio de chave estrangeira
 * O campo fornecedor_id referencia a tabela de fornecedores por meio de chave estrangeira
 * As chaves estrangeiras criado_por e atualizado_por referenciam os usuários responsáveis pela criação e atualização do registro.
 
@@ -57,7 +57,7 @@ Cadastro e gerenciamento dos produtos do sistema.
 ## Observações Técnicas
 
 * A tabela possui duas formas de identificação: o ID para as regras internas do banco de dados e o código para as regras de negócio do sistema.
-* A coluna codigo dos produtos será gerada no formato P0001, com incremento sequencial de uma unidade (P0002, P0003, P0004 e assim por diante).
+* A coluna codigo dos produtos será gerada no formato P00001, com incremento sequencial de uma unidade (P00002, P00003, P00004 e assim por diante).
 * Os valores das colunas custo e valor_venda serão armazenados no banco de dados como INTEGER, utilizando a estratégia de multiplicação por 100 para evitar problemas de precisão com valores monetários.
 * Todos os campos deverão receber tratamento de remoção de espaços em branco antes e depois dos dados (trim).
 * Todos os campos deverão receber tratamento para armazenamento em letras maiúsculas (uppercase).

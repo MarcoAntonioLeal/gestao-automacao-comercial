@@ -12,14 +12,14 @@ CREATE TABLE movimentacoes_caixas (
 	nome_cliente TEXT
 
 	FOREIGN KEY(usuario_mov_id)
-    REFERENCES usuarios(id),
+    	REFERENCES usuarios(id),
 	
-    FOREIGN KEY(cliente_id)
-    REFERENCES clientes(id),
+    	FOREIGN KEY(cliente_id)
+    	REFERENCES clientes(id),
 
 	FOREIGN KEY(pedido_id)
 	REFERENCES pedidos(id),
 
 	FOREIGN KEY(turno_caixa_id)
-    REFERENCES caixas(id)
+    	REFERENCES caixas(id)
 )

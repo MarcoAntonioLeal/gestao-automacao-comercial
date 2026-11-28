@@ -41,7 +41,7 @@ Cadastro e gerenciamento dos clientes do sistema.
 ## Observações Técnicas
 
 * A tabela possui duas formas de identificação: o ID para as regras internas do banco de dados e o código para as regras de negócio do sistema.
-* A coluna codigo dos clientes será gerada no formato C0001, com incremento sequencial de uma unidade (C0002, C0003, C0004 e assim por diante).
+* A coluna codigo dos clientes será gerada no formato C00001, com incremento sequencial de uma unidade (C00002, C00003, C00004 e assim por diante).
 * Os campos de CPF, CNPJ, CEP e telefones possuirão máscaras de exibição nos inputs do frontend.
 * O CPF e o CNPJ possuirão validação antes da gravação dos dados.
 * O CEP possuirá integração com API de consulta de endereços.

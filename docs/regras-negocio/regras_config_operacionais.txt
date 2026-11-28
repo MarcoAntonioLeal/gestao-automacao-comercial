@@ -15,8 +15,7 @@ Armazenar os dados das configurações operacionais da empresa proprietária do 
 
 ## Regras de Negócio
 
-* A configuração inicial será realizada durante a instalação do sistema, podendo ser alterada posteriormente por meio do módulo de Configurações Operacionais.
-
+* A configuração operacional será realizada durante a instalação do sistema, podendo ser alterada posteriormente por meio do módulo de Configurações Operacionais.
 * A opção Controle de Caixa estará habilitada por padrão.
 * Quando habilitada, o sistema exigirá a abertura e o fechamento de caixa para realização das operações de venda.
 * Recomenda-se que o fechamento seja realizado ao final de cada expediente.

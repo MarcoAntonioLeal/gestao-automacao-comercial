@@ -54,7 +54,7 @@ Cadastro e gerenciamento dos fornecedores do sistema.
 ## Observações Técnicas
 
 * A tabela possui duas formas de identificação: o ID para as regras internas do banco de dados e o código para as regras de negócio do sistema.
-* A coluna codigo dos fornecedores será gerada no formato F0001, com incremento sequencial de uma unidade (F0002, F0003, F0004 e assim por diante).
+* A coluna codigo dos fornecedores será gerada no formato F00001, com incremento sequencial de uma unidade (F00002, F00003, F00004 e assim por diante).
 * Os campos de CPF, CNPJ, CEP e telefones possuirão máscaras de exibição nos inputs do frontend.
 * O CPF e o CNPJ possuirão validação antes da gravação dos dados.
 * O CEP possuirá integração com API de consulta de endereços.

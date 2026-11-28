@@ -1,0 +1,13 @@
+formas_recebimento - R
+fornecedores - F
+grupos - G
+itens_entradas - T
+itens_pedidos - I
+movimentacoes_caixa - M
+notas_entradas - N
+pedidos - pelo número do pedido
+produtos - P
+usuarios - U
+caixas - X
+clientes - C
+fluxo_produtos - L

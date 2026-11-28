@@ -33,9 +33,8 @@ Cada registro representa a movimentação de um único produto.
 ## Observações Técnicas
 
 * A tabela possui duas formas de identificação: o ID para as regras internas do banco de dados e o código para as regras de negócio do sistema.
-* A coluna codigo será gerada no formato L0001, com incremento sequencial de uma unidade (L0002, L0003, L0004 e assim por diante).
+* A coluna codigo será gerada no formato L00001, com incremento sequencial de uma unidade (L00002, L00003, L00004 e assim por diante).
 * As colunas est_anterior, quantidade_mov e est_atual serão NOT NULL. A coluna quantidade_mov deverá aceitar valores positivos e negativos, pois valores negativos serão utilizados nos cancelamentos de vendas.
-* Os valores das colunas est_anterior, quantidade_mov e est_atual serão armazenados no banco de dados como REAL, pois a movimentação poderá ser decimal (com ponto flutuante).
 * Os campos esto_anterior, quantidade_mov e esto_atual deverão respeitar as regras de controle de estoque definidas pelo módulo de Produtos. O módulo de Fluxo de Produtos deverá apenas registrar os valores correspondentes à movimentação, garantindo a consistência entre o saldo anterior, a quantidade movimentada e o saldo resultante.
 * Todos os campos deverão receber tratamento de remoção de espaços em branco antes e depois dos dados (trim).
 * Todos os campos deverão receber tratamento para armazenamento em letras maiúsculas (uppercase).
