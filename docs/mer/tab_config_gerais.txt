@@ -1,5 +1,5 @@
 CREATE TABLE config_gerais (
-	id INTEGER PRIMARY KEY CHECK(id = 1),
+	id INTEGER PRIMARY KEY,
 	nome_empresa TEXT NOT NULL CHECK(length(nome_empresa) <= 70),
 	tipo_pessoa TEXT NOT NULL CHECK(tipo_pessoa IN ('PF', 'PJ')),
    	cpf TEXT CHECK(length(cpf) = 11),

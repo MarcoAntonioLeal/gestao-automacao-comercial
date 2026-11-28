@@ -7,7 +7,7 @@ CREATE TABLE itens_entradas (
 	codigo_prod TEXT NOT NULL,
 	nome TEXT NOT NULL CHECK(length(nome) <= 100),
 	cod_barras TEXT CHECK(length(cod_barras) BETWEEN 8 AND 14),	
-	unidade_venda_id INTEGER NOT NULL,
+	cod_associado INTEGER,
 	valor_unidade INTEGER NOT NULL CHECK(valor_unidade > 0),
 	quantidade REAL NOT NULL CHECK(quantidade > 0),
 	valor_total INTEGER NOT NULL CHECK(valor_total > 0),
@@ -18,13 +18,10 @@ CREATE TABLE itens_entradas (
 	custo INTEGER CHECK(custo >= 0),
 
 	FOREIGN KEY(produto_id)
-    REFERENCES produtos(id),
-
-	FOREIGN KEY(unidade_venda_id)
-    REFERENCES unidades_venda(id),
+    	REFERENCES produtos(id),
 
 	FOREIGN KEY(nota_entrada_id)
-    REFERENCES notas_entradas(id),
+    	REFERENCES notas_entradas(id),
 
 	FOREIGN KEY(criado_por)
 	REFERENCES usuarios(id)

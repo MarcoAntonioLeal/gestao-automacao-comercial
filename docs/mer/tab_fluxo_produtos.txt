@@ -8,9 +8,9 @@ CREATE TABLE fluxo_produtos (
 	operacao TEXT CHECK(operacao IN ('MANUAL')),
 	entrada_nota_id INTEGER,
 	saida_venda_id INTEGER,
-	est_anterior REAL NOT NULL,
-	quantidade_mov REAL NOT NULL,
-	est_atual REAL NOT NULL,
+	est_anterior INTEGER NOT NULL,
+	quantidade_mov INTEGER NOT NULL,
+	est_atual INTEGER NOT NULL,
 	
 	FOREIGN KEY(saida_venda_id)
 	REFERENCES pedidos(num_pedido),
@@ -22,5 +22,5 @@ CREATE TABLE fluxo_produtos (
 	REFERENCES usuarios(id),
 
 	FOREIGN KEY(produto_id)
-    REFERENCES produtos(id)
+    	REFERENCES produtos(id)
 )

@@ -10,16 +10,19 @@ CREATE TABLE itens_pedidos (
 	fornecedor_id INTEGER,
 	fornecedor_nome TEXT,
 	valor_unitario INTEGER NOT NULL CHECK(valor_unitario > 0),
-	quant_vendida REAL NOT NULL CHECK(quant_vendida > 0),
+	quant_vendida INTEGER NOT NULL CHECK(quant_vendida > 0),
 	valor_total INTEGER NOT NULL CHECK(valor_total > 0),
 	cliente_id INTEGER,
 	cliente_nome TEXT,
 	item_cancelado TEXT NOT NULL DEFAULT 'N' CHECK(item_cancelado IN ('S', 'N')), 
-	unidade_venda text not null CHECK(unidade_venda IN ('UN','KG','ML','PC','M')),	
+	un_venda_id INTEGER NOT NULL,	
 	data_criacao TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
 	criado_por INTEGER NOT NULL,
 	data_atualizacao TEXT, 
 	atualizado_por INTEGER,
+
+	FOREIGN KEY(un_venda_id)
+	REFERENCES unidades_venda(id),
 
 	FOREIGN KEY(criado_por)
 	REFERENCES usuarios(id),
