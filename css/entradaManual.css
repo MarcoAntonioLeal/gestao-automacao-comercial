@@ -69,6 +69,10 @@ ul {
 #estAtual,
 #novoEst {width: 7rem;}
 
+#obs {
+    height: 7rem;
+    width: 40%;
+}
 
 /*====Tabela de produtos, clientes e fornecedores====*/
 .sec-table {
@@ -118,6 +122,8 @@ table {
         margin: auto;
         margin-bottom: 2rem;
     }
+
+    #obs {width: 100%;}
 }
 
 @media (max-width: 768px) {
