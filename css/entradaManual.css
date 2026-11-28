@@ -58,8 +58,10 @@ ul {
 
 .ajusteLabel {margin-left: 1rem;}
 #produto {min-width: 60%;}
+#fornecedor {width: 10rem;}
 
-#codigo, 
+#codigo,
+#numNota, 
 #custoAtual, 
 #precoAtual, 
 #novoCusto, 
@@ -86,6 +88,8 @@ table {
         position: sticky;
         top: 0;
     }
+
+    td img {cursor: pointer;}
 }
 
 #width-selecionar {width: 7rem;}
@@ -97,6 +101,9 @@ table {
 #width-qtd-mov {width: 8rem;}
 #width-custo {width: 7rem;}
 #width-preco {width: 7rem;}
+#width-num-nota {width: 7rem;}
+#width-forn {width: 10rem;}
+#width-obs {width: 1.6rem;}
 
 
 /*==Responsividade==*/

@@ -122,6 +122,36 @@
 
                 <section class="sec-dados-prod">
                     <div>
+                        <label for="numNota">Nº Nota:</label>
+                        <input type="text" name="numNota" id="numNota" autocomplete="off">
+                    </div>
+                    
+                    <div>
+                        <label for="fornecedor" class="ajusteLabel">Fornecedores:</label>
+
+                        <select name="fornecedor" id="fornecedor">
+                        <!--linha de molde-->
+                            <option disabled selected></option>
+                            <option value="fornecedor 01">fornecedor</option>
+                        <!--linha de molde-->
+                        </select>
+                    </div>
+                </section>
+
+                    <br>
+
+                <section>
+                    <div>
+                        <label for="obs">Observações:</label>
+                        <br>
+                        <textarea name="obs" id="obs" maxlength="100" rows="3" cols="50"></textarea>
+                    </div>
+                </section> 
+                
+                <hr>
+
+                <section class="sec-dados-prod">
+                    <div>
                         <label for="custoAtual">Custo Atual:</label>
                         <input type="text" name="custoAtual" id="custoAtual" class="disabled" readonly>
                     </div>
@@ -172,6 +202,9 @@
                         <th id="width-qtd-mov">Quant. Mov.</th>
                         <th id="width-custo">Custo</th>
                         <th id="width-preco">Preço</th>
+                        <th id="width-num-nota">Nº Nota:</th>
+                        <th id="width-forn">Fornecedor:</th>
+                        <th id="width-obs">OBS:</th>
                     </tr>
                 </thead>
 
@@ -189,11 +222,40 @@
                         <td>3</td>
                         <td>2,75</td>
                         <td>6,90</td>
+                        <td>12561</td>
+                        <td>Fornecedor</td>
+                        <td>
+                            <img src="../img/eye-open.svg" alt="" class="icon-xs" data-bs-toggle="modal" data-bs-target="#obsModal">
+                        </td>
                     </tr>
                     <!--linha de molde-->
                 </tbody>
             </table>
         </section>
+
+        <!--- Corpo Modal Observações ------------------------------------------------------------>
+        <div class="modal fade" id="obsModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="observacoesLabel" aria-hidden="true">
+                                
+            <div class="modal-dialog modal-sm">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-4" id="observacoesLabel">
+                            Observações
+                        </h1>
+
+                        <button type="button" 
+                        class="btn-close" 
+                        data-bs-dismiss="modal" 
+                        aria-label="Close">
+                        </button>
+                    </div>
+
+                    <div class="modal-body">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi, quia illo sit tempore tempora commodi laudantium accusamus? Repellat, consequuntur laudantium nulla ut commodi rerum mollitia perferendis velit temporibus cum placeat! lore
+                    </div>
+                </div>
+            </div>
+        </div>
     </main>
     
     <footer>
