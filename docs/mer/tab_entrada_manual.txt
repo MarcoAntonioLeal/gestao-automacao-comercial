@@ -1,0 +1,26 @@
+CREATE TABLE entrada_manual (
+	id INTEGER PRIMARY KEY,
+   	codigo TEXT UNIQUE NOT NULL,
+	criado_por INTEGER NOT NULL,
+	data_criacao TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+	status TEXT NOT NULL CHECK(status IN ('ENTRADA', 'SAIDA')),
+	produto_id INTEGER NOT NULL,
+	numero_nota TEXT,
+	fornecedor_id INTEGER, 
+	observacao TEXT CHECK(length(observacao) <= 100),
+	custo_atual INTEGER NOT NULL,
+	preco_atual INTEGER NOT NULL,
+	est_atual INTEGER NOT NULL,
+	novo_custo INTEGER,
+	novo_preco INTEGER,
+	novo_est INTEGER NOT NULL,
+	
+	FOREIGN KEY(criado_por)
+	REFERENCES usuarios(id),
+
+	FOREIGN KEY(fornecedor_id)
+	REFERENCES fornecedores(id),
+
+	FOREIGN KEY(produto_id)
+    	REFERENCES produtos(id)
+)
