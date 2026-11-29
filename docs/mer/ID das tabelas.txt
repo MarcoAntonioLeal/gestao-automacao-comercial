@@ -11,3 +11,5 @@ usuarios - U
 caixas - X
 clientes - C
 fluxo_produtos - L
+unidades_venda - V
+entrada_manual - E
