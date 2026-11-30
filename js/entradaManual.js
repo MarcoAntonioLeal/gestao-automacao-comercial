@@ -108,7 +108,6 @@ custoPreco.forEach(ev => {
         .replace(/[^0-9,.]/g, '') // apenas numeros
         .replace(/\./g, ',') // troca ponto por virgula
         .replace(/,(?=.*[,])/g, '') // uma virgula somente
-        .replace(/^(,)/, '') // ñ virgula no início
         .replace(/(,\d{2})\d+/g, '$1') // duas casas decimais       
     })
 })
@@ -149,39 +148,37 @@ document.addEventListener('click', element => {
         
             if(allValueZero) {
                 novoEstoque.value = 0
+            }
+
+            while(estoqueInArray[0] == 0) {
+                estoqueInArray.splice(0, 1)
+            }
+
+            while(estoqueInArray[estoqueInArray.length - 1] == 0) {
+                estoqueInArray.splice(-1, 1)
+            }
+
+            console.log(estoqueInArray)
 
            //Para virgula no final     
-           } else if(novoEstoque.value.endsWith(',')) {
+            if(estoqueInArray[estoqueInArray.length - 1] == ',') {
                 estoqueInArray.pop()
-
-                while(estoqueInArray[0] == 0) {
-                    estoqueInArray.shift()
-                }
-
                 novoEstoque.value = estoqueInArray.join('')
-
+              
             //Para virgula no início    
-            } else if(novoEstoque.value.startsWith(',')) {
-
+            } else if(estoqueInArray[0] == ',') {
+                novoEstoque.value =
+                estoqueInArray.join('').
+                padStart(estoqueInArray.length + 1, '0')
                
+            } else {
+                novoEstoque.value = estoqueInArray.join('')
             }
         }
     
+        /*==Tratando valores do input de custo e preço==*/
 
-        
-
-        /*
-        //Para vírgula
-        if(novoEstoque.value.startsWith(',')) { //Para virgula no início
-
-            novoEstoque.value = String(novoEstoque.value.padStart(
-                novoEstoque.value.length + 1, '0'
-            ))
-
-        } else if (novoEstoque.value.endsWith(',')) { //Para virgula no final
-            novoEstoque.value = novoEstoque.value.slice(0, -1)
-        } 
-*/
+    
 
        console.log(novoEstoque.value)
     
