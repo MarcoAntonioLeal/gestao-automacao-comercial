@@ -89,7 +89,6 @@ codigo.addEventListener('input', element => {
     element.target.value = element.target.value.replace(/\D/g, '')
 })
 
-let estoque = ''
 const novoEstoque = document.querySelector('#novoEst')
 novoEstoque.addEventListener('input', element => {
     element.target.value = element.target.value
@@ -97,11 +96,8 @@ novoEstoque.addEventListener('input', element => {
         .replace(/\./g, ',') // troca ponto por virgula
         .replace(/,(?=.*[,])/g, '') // uma virgula somente
         .replace(/(,\d{3})\d+/g, '$1') // três casas decimais
-
-        estoque = element.target.value
 })
 
-let custo = ''
 const novoCusto = document.querySelector('#novoCusto')
 novoCusto.addEventListener('input', element => {
     element.target.value = element.target.value
@@ -109,11 +105,8 @@ novoCusto.addEventListener('input', element => {
         .replace(/\./g, ',') // troca ponto por virgula
         .replace(/,(?=.*[,])/g, '') // uma virgula somente
         .replace(/(,\d{2})\d+/g, '$1') // duas casas decimais
-        
-        custo = element.target.value
 })
 
-let preco = ''
 const novoPreco = document.querySelector('#novoPreco')
 novoPreco.addEventListener('input', element => {
     element.target.value = element.target.value
@@ -121,12 +114,53 @@ novoPreco.addEventListener('input', element => {
         .replace(/\./g, ',') // troca ponto por virgula
         .replace(/,(?=.*[,])/g, '') // uma virgula somente
         .replace(/(,\d{2})\d+/g, '$1') // duas casas decimais
-        
-        preco = element.target.value
 })
 
 //Envio das informações
 const form = document.querySelector('form')
+
+function zeroParaValorSemVirgula(valor) {
+
+    if(!String(valor.value).includes(',')) {
+        let estoqueInArray = [...valor.value]
+        
+        if(estoqueInArray.every(value => value == 0)) {
+            valor.value = 0
+        } 
+    }
+}
+
+function zeroParaValorComVirgula(valor) {
+    if(String(valor.value).includes(',')) {
+        let allValueZero = [...valor.value.replace(',', '')].every(value => value == 0)
+        let estoqueInArray = [...valor.value]
+        
+        while(estoqueInArray[0] == 0) {
+            estoqueInArray.splice(0, 1)
+        }
+
+        while(estoqueInArray[estoqueInArray.length - 1] == 0) {
+            estoqueInArray.splice(-1, 1)
+        }
+
+        //Para virgula no final     
+        if(estoqueInArray[estoqueInArray.length - 1] == ',') {
+            estoqueInArray.pop()
+            valor.value = estoqueInArray.join('')
+              
+        //Para virgula no início    
+        } else if(estoqueInArray[0] == ',') {
+            valor.value =
+            estoqueInArray.join('').
+            padStart(estoqueInArray.length + 1, '0')
+               
+        } else {
+            valor.value = estoqueInArray.join('')
+        }
+
+        if(allValueZero) {valor.value = 0}
+    }
+}
 
 document.addEventListener('click', element => {
 
@@ -134,23 +168,35 @@ document.addEventListener('click', element => {
     if(!btnSalvar) return
 
     if(form.reportValidity()) {
-/*parei aqui, acredito que tenha de validar primeiro o custo e preco e deixar o estoque por último. no custo e preco não colocar return apenas deixar o campo vazio */
-
-        if(estoque.startsWith(',') && estoque.length === 1) return
-        if(custo.startsWith(',') && custo.length === 1) return
-        if(preco.startsWith(',') && preco.length === 1) return
-
-        function semZeroEsquerdaDireita(array) {
-            while(array[0] == 0) {
-                array.splice(0, 1)
-            }
-
-            while(array[array.length - 1] == 0) {
-                array.splice(-1, 1)
-            }
-        }
         
-        /*==Tratando valores do input de estoque==*/
+        if(novoEstoque.value.startsWith(',') && novoEstoque.value.length === 1) return
+
+        if(novoCusto.value.startsWith(',') && novoCusto.value.length === 1) {
+            novoCusto.value = ''
+        } 
+
+        if(novoPreco.value.startsWith(',') && novoPreco.value.length === 1) {
+            novoPreco.value = ''
+        }
+
+        zeroParaValorSemVirgula(novoCusto)
+        zeroParaValorComVirgula(novoCusto)
+
+        zeroParaValorSemVirgula(novoPreco)
+        zeroParaValorComVirgula(novoPreco)
+
+        zeroParaValorSemVirgula(novoEstoque)
+        zeroParaValorComVirgula(novoEstoque)
+
+
+        /*
+        Parei aqui, testar se ficou correto somente com função. Abaixo está a parte de estoque em comentário aguardadno verificar se eficou correto. Estando correto só apagá-lo
+        */
+
+
+
+
+        /*==Tratando valores do input de estoque==
         
         //tratando o zero para valor sem virgula
         if(!String(novoEstoque.value).includes(',')) {
@@ -192,50 +238,7 @@ document.addEventListener('click', element => {
 
             if(allValueZero) {novoEstoque.value = 0}
         }
-    
-
-        /*==Tratando valores do input de custo e preço==*/
-/*
-        //tratando o zero para valor sem virgula
-        if(!String(novoEstoque.value).includes(',')) {
-            let estoqueInArray = [...novoEstoque.value]
-        
-            if(estoqueInArray.every(value => value == 0)) {
-                novoEstoque.value = 0
-
-            } else {
-                while(estoqueInArray[0] == 0) {
-                    estoqueInArray.shift()
-                }
-
-                novoEstoque.value = estoqueInArray.join('')
-            }
-        }
-
-        //tratando o zero para valor com virgula
-        if(String(novoEstoque.value).includes(',')) {
-            let allValueZero = [...novoEstoque.value.replace(',', '')].every(value => value == 0)
-            let estoqueInArray = [...novoEstoque.value]
-        
-            semZeroEsquerdaDireita(estoqueInArray)
-
-           //Para virgula no final     
-            if(estoqueInArray[estoqueInArray.length - 1] == ',') {
-                estoqueInArray.pop()
-                novoEstoque.value = estoqueInArray.join('')
-              
-            //Para virgula no início    
-            } else if(estoqueInArray[0] == ',') {
-                novoEstoque.value =
-                estoqueInArray.join('').
-                padStart(estoqueInArray.length + 1, '0')
-               
-            } else {
-                novoEstoque.value = estoqueInArray.join('')
-            }
-
-            if(allValueZero) {novoEstoque.value = 0}
-        }*/
+    */
 
         console.log(novoCusto.value)
         console.log(novoPreco.value)
