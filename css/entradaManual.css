@@ -71,7 +71,7 @@ ul {
 
 #obs {
     height: 7rem;
-    width: 40%;
+    min-width: 60%;
 }
 
 /*====Tabela de produtos, clientes e fornecedores====*/
@@ -122,8 +122,6 @@ table {
         margin: auto;
         margin-bottom: 2rem;
     }
-
-    #obs {width: 100%;}
 }
 
 @media (max-width: 768px) {
@@ -166,4 +164,6 @@ table {
             margin: auto;
         }
     }
+
+    #obs {width: 100%;}
 }
