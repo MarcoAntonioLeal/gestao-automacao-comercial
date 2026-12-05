@@ -19,7 +19,7 @@
         </div>
     </header>
     <main class="container-fluid">
-<!--
+
         <button class="navbar-toggler shadow-none navbar"
         type="button"
         id="btn-toggler"
@@ -47,7 +47,7 @@
                 <li id="liPagInicial"></li>
             </ul>
         </div>
--->        
+       
         <section id="sec-menu">
             <a href="./criarCliente.html" class="borda" id="btnNovo">
                 <img src="../img/novo-cliente.svg" alt="" class="icon-l" id="imgNovo">
@@ -175,20 +175,6 @@
                     X
                 </button>
             </div>
-
-            <div>
-                <strong>Legendas:</strong>
-                <ul class="legenda">
-                    <li>
-                        <img src="../img/lapis.svg" alt="" class="icon-xs">Editar Cliente
-                    </li>
-
-                    <li>
-                        <img src="../img/comprasCliente.svg" alt="" class="icon-xs">Compras Cliente
-                    </li>
-                </ul>
-            </div>
-            
         </section>
 
         <section class="table-responsive sec-table ">
@@ -196,7 +182,24 @@
 
                 <thead>
                     <tr>
-                        <th id="width-nome">Nome</th>
+                        <th id="width-nome">
+                            <img src="../img/duvida.svg" alt="" class="icon-xs icon-duvida" 
+                            data-bs-toggle="tooltip" data-bs-html="true" data-bs-custom-class="custom-tooltip"
+                            data-bs-title="
+                            <h6>Legendas:</h6>
+            
+                            <div>
+                                <p>
+                                    <img src='../img/lapis.svg' class='icon-xs'> Editar Cliente
+                                </p>
+
+                                <p>
+                                    <img src='../img/comprasCliente.svg' class='icon-xs'> Compras Cliente
+                                </p>
+                            </div>">
+
+                            <div>Nome</div>
+                        </th>
                         <th id="width-codigo">Código</th>
                         <th id="width-cpf-cnpj">CPF/CNPJ</th>
                         <th id="width-telefone">Telefone</th>

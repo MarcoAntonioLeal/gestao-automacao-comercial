@@ -1,3 +1,6 @@
+const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+
 const btnClear = document.querySelector('#button-clear')
 const campoPesquisarCliente = document.querySelector('#campoPesquisarCliente')
 

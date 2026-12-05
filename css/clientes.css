@@ -1,4 +1,31 @@
-#width-nome {width: 28.4%}
+/*====Botão Toggler====*/
+.navbar-toggler {
+    display: none;
+    width: 3.5rem;
+    height: 3.5rem;
+    margin: auto;
+    background-color: var(--cor-04);
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    margin-bottom: -5px;    
+    padding: 0;
+    list-style-type: none;
+}
+
+#width-nome {
+    display: flex;
+    justify-content: space-between;
+
+    & div {margin: auto;}
+    & img {cursor: help;}
+}
+
 #width-codigo {width: 6%;}
 #width-cpf-cnpj {width: 10%;}
 #width-telefone {width: 8.4%;}
@@ -8,13 +35,60 @@
 #width-editar {width: 1.6%;}
 #width-compras-cliente {width: 1.6%;}
 
+/*====Modal de filtro de pesquisa====*/
 .modal-body-pesquisar {
     flex-direction: column;
+    white-space: nowrap;
+    overflow: auto;
 
     & hr {
         width: initial;
         height: initial;
-        margin: 1rem;
-        border: 1px solid var(--cor-04);
+        border-color: var(--cor-04);
+        opacity: 100%;
+        background-color: var(--cor-04);
+    }
+
+    & input {margin-bottom: 1rem;}
+    & label {font-weight: normal;}
+}
+
+/*botão toogle*/
+@media (max-width: 750px) {
+    .busca-elemento {
+        margin-top: 1.5rem;
+    }
+
+    #meuMenu:has(.show), #btn-toggler {
+        display: block;
+    }
+
+    .linha-vertical {height: 5rem;}
+
+    li > button, li > a {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        align-items: center;
+
+        height: 4.8rem;
+        width: 4.8rem;
+
+        border: 1px solid var(--cor-12) !important;
+        box-shadow: 3px 3px 3px var(--cor-shadow);
+        font-size: 1.02rem;
+        color: inherit;
+        transition-duration: .5s !important;
+
+        &:hover {
+            background-color: var(--cor-04) !important;
+            box-shadow: 3px 3px 3px var(--cor-shadow-hover);
+            transition-duration: .5s;
+        }  
+
+        & hr {
+            width: 100%;
+            margin: auto;
+        }
     }
 }
