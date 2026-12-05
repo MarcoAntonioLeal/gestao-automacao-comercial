@@ -4,281 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Página Inicial</title>
+    <title>Login</title>
     
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
     <link rel="stylesheet" href="../css/global.css">
     <link rel="stylesheet" href="../css/index.css">
+
 </head>
 <body>
-    <nav class="navbar navbar-expand-sm px-5">
+    <section class="style-padrao-login">
+        <h1>Say-System</h1>
 
-        <div class="container-fluid">
-            <a class="navbar-brand">
-                <img src="../img/logo.svg" alt="" class="icon-l"> 
-                <span class="fs-4 text-logo">Say-System</span>
-            </a>
-
-            <button class="navbar-toggler shadow-none" type="button" 
-                data-bs-toggle="offcanvas"
-                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            
-            <div class="offcanvas offcanvas-end" tabindex="-1" 
-            id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
-
-                <div class="offcanvas-header">
-                    <h3 class="offcanvas-title" id="offcanvasNavbarLabel">
-                        Say-System
-                        <img src="../img/logo.svg" alt="" class="icon-m">
-                    </h3>
-
-                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-                </div>
-
-                <div class="offcanvas-body">
-                    <ul class="navbar-nav ms-auto">
-                    
-                        <!--btn backup responsivo-->
-                        <li class="nav-item" id="listBackupNavbar">
-                            <a href="../views/backup.html" class="nav-link me-5 btn backup">
-                                Backup
-                                <img src="../img/salvar.svg" alt="" class="icon-s" id="imgBackup">
-                            </a>
-                        </li>
-
-                        <li class="nav-item dropdown px-3" id="menuUsuario">
-
-                            <button class="nav-link dropdown-toggle text-logo"
-                            id="btnMenuUsuario"
-                            data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                                Marco 
-                            </button>
-
-                            <ul class="dropdown-menu" id="listaUsuario">
-                                <li>
-                                    <a class="dropdown-item" href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer">
-                                        Whatsapp Web
-                                        <img src="../img/whatsapp.svg" alt="" class="icon-ms">
-                                    </a>
-                                </li>
-
-                                <li>
-                                    <a class="dropdown-item" href="#" target="_blank" rel="noopener noreferrer">
-                                        Manual Sistema
-                                        <img src="../img/manual-sistema.svg" alt="" class="icon-ms">
-                                    </a>
-                                </li>
-
-                                <li><hr class="dropdown-divider"></li>
-                    
-                                <!--btn backup responsivo-->
-                                <li id="listBackupDropdown"></li>
-
-                                <li>
-                                    <a class="dropdown-item" href="usuarios.html">
-                                        Usuários
-                                        <img src="../img/usuario.svg" alt="" class="icon-ms">
-                                    </a>
-                                </li>
-                                
-                                <li>
-                                    <a class="dropdown-item" href="configGerais.html">
-                                        Config. Gerais
-                                        <img src="../img/configuracoes.svg" alt="" class="icon-ms">
-                                    </a>
-                                </li>
-
-                                <li>
-                                    <a class="dropdown-item" href="configOperacionais.html">
-                                        Parâmetros
-                                        <img src="../img/parametros.svg" alt="" class="icon-ms">
-                                    </a>
-                                </li>
-
-                                <li>
-                                    <a class="dropdown-item" href="../views/login.html">
-                                        Sair
-                                        <img src="../img/sair.svg" alt="" class="icon-ms">
-                                    </a>
-                                </li>
-                            </ul>
-                        </li>
-                    
-                        <li class="nav-item ms-4 listHoraNavbar">
-                            <span class="nav-link text-logo hora">
-                                10:40 | 09/10
-                            </span>
-                        </li>
-                        <li class="nav-item ms-4 btn btn-fechar-sistema">
-                            <span class="nav-link">
-                                <img src="../img/fechar-sistema.svg" alt="" class="icon-s">
-                            </span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <main class="container">
-
-        <div class="listHoraMain"></div>
-        
-        <section class="style-padrao borda" id="sec-valor-venda">
+        <form action="../views/dashboard.html">
             <div>
-                <div>Movimentação:</div>
-
-                <div class="btn-group" role="group" aria-label="Basic radio toggle button group">
-                    <input type="radio" class="btn-check" name="periodo" value="dia" id="btnradio1" autocomplete="off" checked>
-                    <label class="btn btn-outline-primary" for="btnradio1">Dia</label>
-
-                    <input type="radio" class="btn-check" name="periodo" value="semana" id="btnradio2" autocomplete="off">
-                    <label class="btn btn-outline-primary" for="btnradio2">Semana</label>
-
-                    <input type="radio" class="btn-check" name="periodo" value="mes" id="btnradio3" autocomplete="off">
-                    <label class="btn btn-outline-primary" for="btnradio3">Mês</label>
-                </div>
-
+                <label for="senha">Senha:</label>
+                <input type="password" name="senha" id="senha" autofocus required>
             </div>
 
-            <div id="vl-vendas">
-                <button type="button" class="btn" id="btnEyeSenha">
-                    <img src="../img/eye-open.svg" alt="" class="icon-xs" id="imgEyeSenha" data-eye="open">
-                </button>
-                <div id="valor">R$ 000.000,00</div>
-            </div>
+            <br>
+            
+            <button type="submit" id="btnEntrar">Entrar</button>
+        </form>
+    </section>
 
-        </section>
+    <script>
+        const inputSenhaLogin = document.querySelector('#senha')
+        const btnEntrar = document.querySelector('#btnEntrar')
 
-        <hr class="my-5">
-
-        <section class="sec-cards">
-            <div>Módulos de Venda</div>
-
-                <!--CARDS-->
-            <div class="mt-2 cards">
-
-                <!--PDV-->
-                <a href="#" class="style-padrao borda">
-                    
-                    <div class="card-icon">                   
-                        <img src="../img/pdv.svg" alt="" class="icon-m">
-                    </div>
-
-                    <div class="card-text" id="pdv">
-                        PDV    
-                    </div>
-                </a>
-
-                <!--Caixa de Pedidos-->
-                <a href="#" class="style-padrao borda">
-                    
-                    <div class="card-icon">                   
-                        <img src="../img/caixa-pedidos.svg" alt="" class="icon-m">
-                    </div>
-
-                    <div class="card-text">
-                        Caixa de Pedidos    
-                    </div>
-                </a>
-
-                <!--Caixa-->
-                <a href="#" class="style-padrao borda">
-                    
-                    <div class="card-icon">                   
-                        <img src="../img/caixa.svg" alt="" class="icon-m">
-                    </div>
-
-                    <div class="card-text">
-                        Caixa    
-                    </div>
-                </a>
-
-                <!--Relatorios-->
-                <a href="#" class="style-padrao borda">
-                    
-                    <div class="card-icon">                   
-                        <img src="../img/modulo-relatorios.svg" alt="" class="icon-m">
-                    </div>
-
-                    <div class="card-text">
-                        Relatórios    
-                    </div>
-                </a>
-            </div>
-        </section>
-
-        <br>
-
-        <section class="sec-cards">
-            <div>Módulos de Cadastro</div>
-                
-                <!--CARDS-->
-            <div class="mt-2 cards">
-
-                <!--Produtos-->
-                <a href="./produtos.html" class="style-padrao borda">
-                    
-                    <div class="card-icon">                   
-                        <img src="../img/modulo-produto.svg" alt="" class="icon-m">
-                    </div>
-
-                    <div class="card-text">
-                        Produtos    
-                    </div>
-                </a>
-
-                <!--Clientes-->
-                <a href="clientes.html" class="style-padrao borda">
-                    
-                    <div class="card-icon">                   
-                        <img src="../img/modulo-cliente.svg" alt="" class="icon-m">
-                    </div>
-
-                    <div class="card-text">
-                        Clientes    
-                    </div>
-                </a>
-
-                <!--Fornecedores-->
-                <a href="fornecedores.html" class="style-padrao borda">
-                    
-                    <div class="card-icon">                   
-                        <img src="../img/modulo-fornecedor.svg" alt="" class="icon-m">
-                    </div>
-
-                    <div class="card-text">
-                        Fornecedores    
-                    </div>
-                </a>
-
-                <!--Entrada de produtos por xml-->
-                <a href="#" class="style-padrao borda">
-                    
-                    <div class="card-icon">                   
-                        <img src="../img/modulo-xml.svg" alt="" class="icon-l">
-                    </div>
-
-                    <div class="card-text">
-                        Entrada por Nota    
-                    </div>
-                </a>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <img src="../img/logo.svg" alt="" class="icon-m me-2"> 
-        <span class="fs-4 text-logo">Say-System</span>
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-
-    <script src="../js/index.js"></script>
+        document.addEventListener('keydown', ev => {
+            if(ev.key === 'Enter') {
+                btnEntrar.click()
+            }
+        })
+    </script>
 </body>
 </html>

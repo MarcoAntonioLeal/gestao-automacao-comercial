@@ -1,219 +1,55 @@
-body {font-weight: bold; overflow-x: scroll;}    
-main {transition-duration: .7s;}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-
-/*====Barra de Navegacao====*/
-nav {
-    background-color: var(--cor-13);
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
     font-weight: bold;
+
+        background: linear-gradient(
+        120deg,
+        var(--cor-12) 0%,
+        var(--cor-13) 40%,
+        var(--cor-01) 72%,
+        var(--cor-04) 92%,
+        var(--cor-00) 100%
+    );
 }
 
-.navbar-toggler {background-color: var(--cor-04);}
+.style-padrao-login {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
 
-.backup {
-    border: 1.5px solid var(--cor-13);
-    border-radius: var(--radius);
-    background-color: var(--cor-02) !important;
-    transition-duration: .3s;
-}
-
-.dropdown {border-right: 2px solid var(--cor-04);}
-
-.dropdown-item:hover{
+    width: 23rem;
+    height: 20rem;
+    border-radius: 10px;
+    border: 1px solid var(--cor-03);
     background-color: var(--cor-04);
-    transition-duration: .3s;
-}
-
-.btn-fechar-sistema {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border: 1.5px solid var(--cor-13);
-    border-radius: var(--radius);
-    padding: 0 0.7rem;
-    background-color: var(--cor-02) !important;
-    transition-duration: .3s;
-}
-
-
-/*====Hora Main na responsividade====*/
-.listHoraMain {
-    margin-top: 1.5rem;
-    padding: .5rem;
-    border-radius: var(--radius);
-    font-size: x-large;
-}
-
-
-/*====Valor de Vendas====*/
-#sec-valor-venda {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    
-    max-width: 80%;
-    min-height: 8rem;
-    margin-top: 5rem;
-    padding: 0 2rem;
-    border-radius: var(--radius);
-    font-size: larger;
-    transition-duration: .7s;
-
-    &:hover {
-        box-shadow: 3px 3px 3px var(--cor-shadow-hover);
-        transition-duration: .7s;
-    }
-}
-
-.btn-group {width: 5rem;}
-
-#vl-vendas {
-    display: flex;
-    flex-direction: column;
-
-    color: var(--cor-05);
-
-    & button {
-        align-self: flex-end;
-        border: 2px solid var(--cor-04);
-    }
-}
-
-
-/*====Modulos====*/
-.sec-cards {
-    font-size: x-large;
-    margin-bottom: 3rem;
-}
-
-.cards {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2rem;
-}
-
-.cards > a {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-
-    width: 18rem;
-    height: 12rem;
-    border-radius: var(--radius);
+    box-shadow: 3px 3px 3px var(--cor-shadow);
     transition-duration: .5s;
 
     &:hover {
         box-shadow: 3px 3px 3px var(--cor-shadow-hover);
         transition-duration: .5s;
     }
-    
-    &:hover > .card-icon {
-        background-color: var(--cor-09);
-        transition-duration: .5s;
-    }
 }
 
-.card-icon {
+form {
     display: flex;
-    justify-content: center;
     align-items: center;
-
-    width: 5rem;
-    height: 5rem;
-    border-radius: var(--radius);
-    background-color: var(--cor-04);
-    transition-duration: .5s;
+    flex-direction: column;
 }
 
-.card-text {
-    align-self: flex-end;
-    margin-right: 1rem;
-}
+input{width: 10rem;}
 
-#pdv {color: var(--cor-05);}
-
-
-/*====offcanvas====*/
-.offcanvas {background-color: var(--cor-04);}
-
-
-/*==Responsividade==*/
-@media (max-width: 990px) {
-    main {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        transition-duration: .7s;
-    }
-
-    #sec-valor-venda {min-width: 100%;}
-
-    .sec-cards {
-        display: flex;
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .cards {justify-content: center;}
-}
-
-@media (max-width: 575px) {
-    #sec-valor-venda {flex-wrap: wrap;}
-
-     /*Remove a aparência de botão dropdown*/
-    #btnMenuUsuario {
-        pointer-events: none;
-        font-weight: bold;
-
-        &::after {
-            display: none;
-        }
-    }
-
-    /*Deixa as opções sempre visíveis*/
-    #listaUsuario {
-        display: block;
-        position: static;
-        float: none;
-        width: 100%;
-
-        border: none;
-        box-shadow: none;
-        background-color: transparent;
-    }
-
-    #listaUsuario .dropdown-item {
-        padding: .8rem;
-        white-space: normal;
-        color: var(--cor-03) !important;
-    }
-
-    #btnMenuUsuario, .offcanvas-title {color: var(--cor-03) !important;}
-    .dropdown-item:hover {background-color: var(--cor-02);}
-    #menuUsuario {width: 100%;}
-
-    .btn-fechar-sistema {
-        align-self: flex-end;
-        width: 6rem;
-    }
-}
-
-@media (max-width: 440px) {
-    #sec-valor-venda {
-        justify-content: center;
-        gap: 1rem;
-    }
-
-    #vl-vendas {
-        flex-direction: row-reverse;
-        gap: 1rem;
-        margin-bottom: 1rem;
-    }
-}
-
-@media (max-width: 360px) {
-    .navbar-brand, .navbar-toggler {
-        margin: auto;
-    }
+button {
+    width: 8rem;
+    color: inherit;
 }
