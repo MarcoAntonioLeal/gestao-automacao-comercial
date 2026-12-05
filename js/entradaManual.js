@@ -123,10 +123,21 @@ function zeroParaValorSemVirgula(valor) {
 
     if(!String(valor.value).includes(',')) {
         let estoqueInArray = [...valor.value]
-        
+
+        while(estoqueInArray[0] == 0) {
+            estoqueInArray.splice(0, 1)
+        }
+
+        while(estoqueInArray[estoqueInArray.length - 1] == 0) {
+           estoqueInArray.splice(-1, 1)
+        }
+
         if(estoqueInArray.every(value => value == 0)) {
             valor.value = 0
-        } 
+            
+        } else { 
+            valor.value = estoqueInArray.join('')
+        }
     }
 }
 
@@ -171,80 +182,29 @@ document.addEventListener('click', element => {
         
         if(novoEstoque.value.startsWith(',') && novoEstoque.value.length === 1) return
 
-        if(novoCusto.value.startsWith(',') && novoCusto.value.length === 1) {
+        //Custo
+        if((novoCusto.value.startsWith(',') && novoCusto.value.length === 1) || novoCusto.value == '') {
             novoCusto.value = ''
-        } 
 
-        if(novoPreco.value.startsWith(',') && novoPreco.value.length === 1) {
-            novoPreco.value = ''
+        } else {
+            zeroParaValorSemVirgula(novoCusto)
+            zeroParaValorComVirgula(novoCusto)
         }
 
-        zeroParaValorSemVirgula(novoCusto)
-        zeroParaValorComVirgula(novoCusto)
+        //Preco
+        if((novoPreco.value.startsWith(',') && novoPreco.value.length === 1) || novoPreco.value == '') {
+            novoPreco.value = ''
 
-        zeroParaValorSemVirgula(novoPreco)
-        zeroParaValorComVirgula(novoPreco)
+        } else {
+            zeroParaValorSemVirgula(novoPreco)
+            zeroParaValorComVirgula(novoPreco)
+        }
 
+        //Estoque
         zeroParaValorSemVirgula(novoEstoque)
         zeroParaValorComVirgula(novoEstoque)
-
-
-        /*
-        Parei aqui, testar se ficou correto somente com função. Abaixo está a parte de estoque em comentário aguardadno verificar se eficou correto. Estando correto só apagá-lo
-        */
-
-
-
-
-        /*==Tratando valores do input de estoque==
-        
-        //tratando o zero para valor sem virgula
-        if(!String(novoEstoque.value).includes(',')) {
-            let estoqueInArray = [...novoEstoque.value]
-        
-            if(estoqueInArray.every(value => value == 0)) {
-                novoEstoque.value = 0
-
-            } else {
-                while(estoqueInArray[0] == 0) {
-                    estoqueInArray.shift()
-                }
-
-                novoEstoque.value = estoqueInArray.join('')
-            }
-        }
-
-        //tratando o zero para valor com virgula
-        if(String(novoEstoque.value).includes(',')) {
-            let allValueZero = [...novoEstoque.value.replace(',', '')].every(value => value == 0)
-            let estoqueInArray = [...novoEstoque.value]
-        
-            semZeroEsquerdaDireita(estoqueInArray)
-
-           //Para virgula no final     
-            if(estoqueInArray[estoqueInArray.length - 1] == ',') {
-                estoqueInArray.pop()
-                novoEstoque.value = estoqueInArray.join('')
-              
-            //Para virgula no início    
-            } else if(estoqueInArray[0] == ',') {
-                novoEstoque.value =
-                estoqueInArray.join('').
-                padStart(estoqueInArray.length + 1, '0')
-               
-            } else {
-                novoEstoque.value = estoqueInArray.join('')
-            }
-
-            if(allValueZero) {novoEstoque.value = 0}
-        }
-    */
-
-        console.log(novoCusto.value)
-        console.log(novoPreco.value)
-        console.log(novoEstoque.value)
     
-        //form.submit()
+        form.submit()
     }
     novoEstoque.value = ''
 })
