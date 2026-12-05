@@ -21,6 +21,7 @@ ul {
 #width-descricao {
     display: flex;
     justify-content: space-between;
+    height: 48px !important;
 
     & div {margin: auto;}
     & img {cursor: help;}
