@@ -19,10 +19,38 @@
         </div>
     </header>
     <main class="container-fluid">
-        
+<!--
+        <button class="navbar-toggler shadow-none navbar"
+        type="button"
+        id="btn-toggler"
+        data-bs-toggle="collapse"
+        data-bs-target="#meuMenu"
+        aria-controls="meuMenu"
+        aria-expanded="false"
+        aria-label="Abrir menu">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse" id="meuMenu">
+            <ul>
+                <li id="liBtnNovo"></li>
+                <li id="liLinha1"></li>
+                <li id="liBtnPesquisar"></li>
+                <li id="liLinha2"></li>
+                <li id="liBtnPDF"></li>
+            </ul>
+
+            <ul>
+                <li id="liBtnManual"></li>
+                <li id="liLinha4"></li>
+                <li id="liPagInicial"></li>
+            </ul>
+        </div>
+-->        
         <section id="sec-menu">
-            <a href="./criarCliente.html" class="borda">
-                <img src="../img/novo-cliente.svg" alt="" class="icon-l">
+            <a href="./criarCliente.html" class="borda" id="btnNovo">
+                <img src="../img/novo-cliente.svg" alt="" class="icon-l" id="imgNovo">
 
                 <div>
                     <hr>
@@ -30,15 +58,17 @@
                 </div>
             </a>
 
-            <hr class="linha-vertical">
+            <hr class="linha-vertical" id="linha1">
             
             <!--botão modal pesquisar-->
-            <button type="button" class="borda" id="btnPesquisarCliente" data-bs-toggle="modal" data-bs-target="#staticPesquisar">
-                <img src="../img/pesquisar.svg" alt="" class="icon-l">
+            <button type="button" class="borda btnPesquisar" id="btnPesquisarCliente" data-bs-toggle="modal" data-bs-target="#staticPesquisar">
+                <img src="../img/pesquisar.svg" alt="" class="icon-l" id="imgPesquisar">
 
                 <div>
                     <hr>
-                    Pesquisar
+                    <div id="textPesquisar">
+                        Pesquisar
+                    </div>
                 </div>
             </button>
 
@@ -60,11 +90,6 @@
                                 </div>
 
                                 <div>
-                                    <input type="radio" name="busca-cliente" id="clientesAtivos">
-                                    <label for="clientesAtivos">Clientes ativos</label>
-                                </div>
-
-                                <div>
                                     <input type="radio" name="busca-cliente" id="clientesInativos">
                                     <label for="clientesInativos">Clientes inativos</label>
                                 </div>
@@ -78,7 +103,6 @@
                                     <input type="radio" name="busca-cliente" id="nuncaCompraram">
                                     <label for="nuncaCompraram">Clientes que nunca compraram</label>
                                 </div>
-
 
                                 <div>
                                     <input type="radio" name="busca-cliente" id="clienteJuridica">
@@ -117,25 +141,29 @@
                 </div>
             </div>
 
-            <hr class="linha-vertical">
+            <hr class="linha-vertical" id="linha2">
 
-            <a href="#" class="borda">
-                <img src="../img/baixar-pdf.svg" alt="" class="icon-l">
+            <a href="#" class="borda" id="btnPDF">
+                <img src="../img/baixar-pdf.svg" alt="" class="icon-l" id="imgPDF">
 
                 <div>
                     <hr>
-                    Baixar PDF
+                    <div id="textPDF">
+                        Baixar PDF
+                    </div>
                 </div>
             </a>
 
-            <hr class="linha-vertical">
+            <hr class="linha-vertical" id="linha4">
 
-            <a href="./index.html" class="borda">
-                <img src="../img/pag-inicial.svg" alt="" class="icon-l">
+            <a href="./index.html" class="borda" id="pagInicial">
+                <img src="../img/pag-inicial.svg" alt="" class="icon-l" id="imgPagInicial">
 
                 <div>
                     <hr>
-                    Pg. Inicial
+                    <div id="textPagInicial">
+                        Pg. Inicial
+                    </div>
                 </div>
             </a>
 
@@ -163,11 +191,11 @@
             
         </section>
 
-        <section class="sec-table ">
-            <table class="table table-striped table-primary border-secondary" style="border-spacing: 2px;">
+        <section class="table-responsive sec-table ">
+            <table class="table table-striped table-bordered">
 
                 <thead>
-                    <tr class="table-secondary">
+                    <tr>
                         <th id="width-nome">Nome</th>
                         <th id="width-codigo">Código</th>
                         <th id="width-cpf-cnpj">CPF/CNPJ</th>
@@ -222,5 +250,6 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     
     <script src="../js/clientes.js"></script>
+    <script src="../js/btnToogleForCli.js"></script>
 </body>
 </html>
