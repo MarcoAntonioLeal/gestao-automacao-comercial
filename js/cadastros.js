@@ -92,7 +92,7 @@ validationNumber.forEach(element => {
 const btnSalvar = document.querySelector('#btnSalvar')
 const form = document.querySelector('form')
 const modal = new bootstrap.Modal(document.getElementById('idInvalido'))
-const modalBody = document.querySelector('.modal-body')
+const modalBody = document.querySelector('.modal-cpf-cnpj')
 
 btnSalvar.addEventListener('click', () => {
 

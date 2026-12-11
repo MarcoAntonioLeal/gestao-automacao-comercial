@@ -10,7 +10,7 @@
 
     <link rel="stylesheet" href="../css/global.css">
     <link rel="stylesheet" href="../css/cadastros.css">
-    <link rel="stylesheet" href="../css/criarCliente.css">
+    <link rel="stylesheet" href="../css/criarForCli.css">
 </head>
 <body>
     <header class="container">
@@ -50,7 +50,7 @@
         </div>
         
         <section id="sec-menu">
-            <button type="button" class="borda btn-menu" id="btnToggle1" data-btn-menu="novo">
+            <button type="button" class="borda" id="btnToggle1">
                 <img src="../img/novo-cliente.svg" alt="" class="icon-l" id="imgToggle1">
 
                 <div>
@@ -61,7 +61,7 @@
 
             <hr class="linha-vertical" id="linha1">
 
-            <button type="button" class="borda btn-menu btnToggle2" data-btn-menu="salvar">
+            <button type="button" class="borda btnToggle2" id="btnSalvar">
                 <img src="../img/salvar.svg" alt="" class="icon-l" id="imgToggle2">
 
                 <div>
@@ -73,7 +73,7 @@
             <hr class="linha-vertical" id="linha2">
 
             <!--botão modal p/ confimar a exclusão-->
-            <button type="button" class="borda btn-menu" id="btnToggle3" data-btn-menu="excluir" data-bs-toggle="modal" data-bs-target="#staticExcluir">
+            <button type="button" class="borda" id="btnToggle3" data-bs-toggle="modal" data-bs-target="#staticExcluir">
                 <img src="../img/excluir.svg" alt="" class="icon-l" id="imgToggle3">
 
                 <div>
@@ -87,7 +87,7 @@
             <div class="modal-dialog modal-dialog-centered modal-sm">
                 <div class="modal-content">
 
-                    <div class="modal-body">
+                    <div class="modal-body modal-excluir-cliente">
                         Deseja mesmo excluir esse cliente ?
                     </div>
 
@@ -338,7 +338,7 @@
                         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                     </div>
                     
-                    <div class="modal-body"></div>
+                    <div class="modal-body modal-cpf-cnpj"></div>
                 </div>
             </div>
         </div>

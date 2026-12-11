@@ -26,6 +26,16 @@ ul {
 }
 
 
+/*====Modal====*/
+.modal-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    & button {width: 6rem;}
+}
+
+
 /*==Responsividade==*/
 @media (max-width: 1203.5px) {
     header {justify-content: center;}

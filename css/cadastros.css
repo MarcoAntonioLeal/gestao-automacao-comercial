@@ -51,7 +51,7 @@ label[for="labelId"]
 .modal-content {background-color: var(--cor-00);}
 .modal-header {border: none;}
 
-.modal-body {
+.modal-cpf-cnpj {
     display: flex;
     justify-content: center;
     align-items: center;
