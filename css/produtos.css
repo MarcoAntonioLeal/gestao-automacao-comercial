@@ -116,7 +116,7 @@ select {
 }
 
 /*botão toogle*/
-@media (max-width: 750px) {
+@media (max-width: 768px) {
     .busca-elemento {
         margin-top: 1.5rem;
     }

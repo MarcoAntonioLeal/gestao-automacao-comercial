@@ -38,7 +38,7 @@ const linha3 = document.querySelector('#linha3')
 const linha4 = document.querySelector('#linha4')
 
 function responsividadeMenu() {
-    const queryHtml = matchMedia("(max-width: 750px)")
+    const queryHtml = matchMedia("(max-width: 768px)")
 
     if (queryHtml.matches) {
 

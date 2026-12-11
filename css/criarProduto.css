@@ -16,6 +16,11 @@ main {
     & img {margin: auto;}
 }
 
+#sec-menu > button, #sec-menu > a {
+    min-height: 5.8rem;
+    min-width: 5.8rem;
+}
+
 /*====Botão Toggler====*/
 .navbar-toggler {
     display: none;
@@ -202,17 +207,8 @@ td {
     }
 }
 
-@media (max-width: 992px) {
-    #sec-menu > button, #sec-menu > a {
-        height: 4.8rem;
-        width: 4.8rem;
-
-        & img {width: 2.6rem;}
-    }
-}
-
 /*botão toogle*/
-@media (max-width: 750px) {
+@media (max-width: 768px) {
 
     #meuMenu:has(.show), #btn-toggler {
         display: block;
