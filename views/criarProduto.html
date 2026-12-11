@@ -34,23 +34,23 @@
 
         <div class="collapse" id="meuMenu">
             <ul>
-                <li id="liBtnNovo"></li>
+                <li id="liToggle1"></li>
                 <li id="liLinha1"></li>
-                <li id="liBtnSalvar"></li>
+                <li id="liToggle2"></li>
                 <li id="liLinha2"></li>
-                <li id="liBtnExcluir"></li>
+                <li id="liToggle3"></li>
             </ul>
 
             <ul>
-                <li id="liBtnVoltar"></li>
+                <li id="liToggle4"></li>
                 <li id="liLinha4"></li>
-                <li id="liPagInicial"></li>
+                <li id="liToggle5"></li>
             </ul>
         </div>
         
         <section id="sec-menu">
-            <button type="button" class="borda btn-menu btn-novo" data-btn-menu="novo">
-                <img src="../img/novo-produto.svg" alt="" class="icon-l" id="imgNovo">
+            <button type="button" class="borda btn-menu btn-novo" id="btnToggle1" data-btn-menu="novo">
+                <img src="../img/novo-produto.svg" alt="" class="icon-l" id="imgToggle1">
 
                 <div>
                     <hr>
@@ -60,8 +60,8 @@
 
             <hr class="linha-vertical" id="linha1">
 
-            <button type="button" class="borda btn-menu btn-salvar" data-btn-menu="salvar">
-                <img src="../img/salvar.svg" alt="" class="icon-l" id="imgSalvar">
+            <button type="button" class="borda btn-menu btn-salvar btnToggle2" data-btn-menu="salvar">
+                <img src="../img/salvar.svg" alt="" class="icon-l" id="imgToggle2">
 
                 <div>
                     <hr>
@@ -72,8 +72,8 @@
             <hr class="linha-vertical" id="linha2">
 
             <!--botão modal p/ confimar a exclusão-->
-            <button type="button" class="borda btn-menu btn-excluir" data-btn-menu="excluir" data-bs-toggle="modal" data-bs-target="#staticExcluir">
-                <img src="../img/excluir.svg" alt="" class="icon-l" id="imgExcluir">
+            <button type="button" class="borda btn-menu btn-excluir" id="btnToggle3" data-btn-menu="excluir" data-bs-toggle="modal" data-bs-target="#staticExcluir">
+                <img src="../img/excluir.svg" alt="" class="icon-l" id="imgToggle3">
 
                 <div>
                     <hr>
@@ -105,8 +105,8 @@
 
             <hr class="linha-vertical" id="linha3">
 
-            <a href="./produtos.html" class="borda btn-voltar">
-                <img src="../img/voltar.svg" alt="" class="icon-l" id="imgVoltar">
+            <a href="./produtos.html" class="borda btn-voltar" id="btnToggle4">
+                <img src="../img/voltar.svg" alt="" class="icon-l" id="imgToggle4">
 
                 <div>
                     <hr>
@@ -116,12 +116,12 @@
 
             <hr class="linha-vertical" id="linha4">
 
-            <a href="./dashboard.html" class="borda btn-pag-incial">
-                <img src="../img/pag-inicial.svg" alt="" class="icon-l" id="imgPagInicial">
+            <a href="./dashboard.html" class="borda btn-pag-incial" id="btnToggle5">
+                <img src="../img/pag-inicial.svg" alt="" class="icon-l" id="imgToggle5">
 
                 <div>
                     <hr>
-                    <div id="textPagInicial">
+                    <div id="textToggle4">
                         Pg. Inicial
                     </div>
                 </div>
@@ -419,5 +419,5 @@
     <script src="../js/criarProduto/criarProduto.js" defer></script>
     <script src="../js/criarProduto/criarGrupo.js"></script>
     <script src="../js/criarProduto/criarUnVenda.js"></script>
-    <script src="../js/toogle5btns.js" defer></script>
+    <script src="../js/toogle5btns.js"></script>
 </body>                              

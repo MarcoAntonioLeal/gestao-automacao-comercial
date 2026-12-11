@@ -14,18 +14,18 @@ const liLinha3 = document.querySelector('#liLinha3')
 
 const btnToggle1 = document.querySelector('#btnToggle1')
 const imgToggle1 = document.querySelector('#imgToggle1')
+const textToggle1 = document.querySelector('#textToggle1')
 
 const btnToggle2 = document.querySelector('.btnToggle2')
 const imgToggle2 = document.querySelector('#imgToggle2')
-const textToggle1 = document.querySelector('#textToggle1')
+const textToggle2 = document.querySelector('#textToggle2')
 
 const btnToggle3 = document.querySelector('#btnToggle3')
 const imgToggle3 = document.querySelector('#imgToggle3')
-const textToggle2 = document.querySelector('#textToggle2')
+const textToggle3 = document.querySelector('#textToggle3')
 
 const btnToggle4 = document.querySelector('#btnToggle4')
 const imgToggle4 = document.querySelector('#imgToggle4')
-const textToggle3 = document.querySelector('#textToggle3')
 
 const linha1 = document.querySelector('#linha1')
 const linha2 = document.querySelector('#linha2')

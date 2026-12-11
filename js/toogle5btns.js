@@ -1,32 +1,36 @@
 /* Media Querie */
 //Para os botões do menu
 const secMenu = document.querySelector('#sec-menu')
+const buscaElemento = document.querySelector('.busca-elemento') || ''
 
-const liBtnNovo = document.querySelector('#liBtnNovo')
-const liBtnSalvar = document.querySelector('#liBtnSalvar')
-const liBtnExcluir = document.querySelector('#liBtnExcluir')
-const liBtnVoltar = document.querySelector('#liBtnVoltar')
-const liPagInicial = document.querySelector('#liPagInicial')
+const liToggle1 = document.querySelector('#liToggle1')
+const liToggle2 = document.querySelector('#liToggle2')
+const liToggle3 = document.querySelector('#liToggle3')
+const liToggle4 = document.querySelector('#liToggle4')
+const liToggle5 = document.querySelector('#liToggle5')
 
 const liLinha1 = document.querySelector('#liLinha1')
 const liLinha2 = document.querySelector('#liLinha2')
-const liLinha4 = document.querySelector('#liLinha4')
+const liLinha4 = document.querySelector('#liLinha4') || ''
 
-const btnNovo = document.querySelector('.btn-novo')
-const imgNovo = document.querySelector('#imgNovo')
+const btnToggle1 = document.querySelector('#btnToggle1')
+const imgToggle1 = document.querySelector('#imgToggle1')
+const textToggle1 = document.querySelector('#textToggle1') || ''
 
-const btnSalvar = document.querySelector('.btn-salvar') 
-const imgSalvar = document.querySelector('#imgSalvar')
+const btnToggle2 = document.querySelector('.btnToggle2') 
+const imgToggle2 = document.querySelector('#imgToggle2')
+const textToggle2 = document.querySelector('#textToggle2') || ''
 
-const btnExclui = document.querySelector('.btn-excluir')
-const imgExclui = document.querySelector('#imgExcluir')
+const btnToggle3 = document.querySelector('#btnToggle3')
+const imgToggle3 = document.querySelector('#imgToggle3')
+const textToggle3 = document.querySelector('#textToggle3') || ''
 
-const btnVoltar = document.querySelector('.btn-voltar')
-const imgVoltar = document.querySelector('#imgVoltar')
+const btnToggle4 = document.querySelector('#btnToggle4')
+const imgToggle4 = document.querySelector('#imgToggle4')
+const textToggle4 = document.querySelector('#textToggle4') || ''
 
-const pagInicial = document.querySelector('.btn-pag-incial')
-const imgPagInicial = document.querySelector('#imgPagInicial')
-const textPagInicial = document.querySelector('#textPagInicial')
+const btnToggle5 = document.querySelector('#btnToggle5') || ''
+const imgToggle5 = document.querySelector('#imgToggle5') || ''
 
 const linha1 = document.querySelector('#linha1')
 const linha2 = document.querySelector('#linha2')
@@ -34,75 +38,82 @@ const linha3 = document.querySelector('#linha3')
 const linha4 = document.querySelector('#linha4')
 
 function responsividadeMenu() {
-    const queryHtml = matchMedia("(max-width: 770px)")
+    const queryHtml = matchMedia("(max-width: 750px)")
 
     if (queryHtml.matches) {
 
-        imgNovo.classList.remove('icon-l')
-        imgSalvar.classList.remove('icon-l')
-        imgExclui.classList.remove('icon-l')
-        imgVoltar.classList.remove('icon-l')
-        imgPagInicial.classList.remove('icon-l')
+        imgToggle1.classList.remove('icon-l')
+        imgToggle2.classList.remove('icon-l')
+        imgToggle3.classList.remove('icon-l')
+        imgToggle4.classList.remove('icon-l')
+        imgToggle5.classList.remove('icon-l')
 
-        imgNovo.classList.add('icon-m')
-        imgSalvar.classList.add('icon-m')
-        imgExclui.classList.add('icon-m')
-        imgVoltar.classList.add('icon-m')
-        imgPagInicial.classList.add('icon-m')
+        imgToggle1.classList.add('icon-m')
+        imgToggle2.classList.add('icon-m')
+        imgToggle3.classList.add('icon-m')
+        imgToggle4.classList.add('icon-m')
+        imgToggle5.classList.add('icon-m')
 
-        btnNovo.classList.add('btn')
-        btnSalvar.classList.add('btn')
-        btnExclui.classList.add('btn')
-        btnVoltar.classList.add('btn')
-        pagInicial.classList.add('btn')
+        btnToggle1.classList.add('btn')
+        btnToggle2.classList.add('btn')
+        btnToggle3.classList.add('btn')
+        btnToggle4.classList.add('btn')
+        btnToggle5.classList.add('btn')
 
-        textPagInicial.textContent = 'Inicial'
+        textToggle1.textContent = 'Filtro'
+        textToggle2.textContent = 'PDF'
+        textToggle3.textContent = 'Manual'
+        textToggle4.textContent = 'Inicial'
 
         linha3.style.display = 'none'
         
-        liBtnNovo.append(btnNovo)
+        liToggle1.append(btnToggle1)
         liLinha1.append(linha1)
-        liBtnSalvar.append(btnSalvar)
+        liToggle2.append(btnToggle2)
         liLinha2.append(linha2)
-        liBtnExcluir.append(btnExclui)
-        liBtnVoltar.append(btnVoltar)
+        liToggle3.append(btnToggle3)
+        liToggle4.append(btnToggle4)
         liLinha4.append(linha4)
-        liPagInicial.append(pagInicial)
+        liToggle5.append(btnToggle5)
 
     } else {
 
-        imgNovo.classList.remove('icon-m')
-        imgSalvar.classList.remove('icon-m')
-        imgExclui.classList.remove('icon-m')
-        imgVoltar.classList.remove('icon-m')
-        imgPagInicial.classList.remove('icon-m')
+        imgToggle1.classList.remove('icon-m')
+        imgToggle2.classList.remove('icon-m')
+        imgToggle3.classList.remove('icon-m')
+        imgToggle4.classList.remove('icon-m')
+        imgToggle5.classList.remove('icon-m')
 
-        imgNovo.classList.add('icon-l')
-        imgSalvar.classList.add('icon-l')
-        imgExclui.classList.add('icon-l')
-        imgVoltar.classList.add('icon-l')
-        imgPagInicial.classList.add('icon-l')
+        imgToggle1.classList.add('icon-l')
+        imgToggle2.classList.add('icon-l')
+        imgToggle3.classList.add('icon-l')
+        imgToggle4.classList.add('icon-l')
+        imgToggle5.classList.add('icon-l')
 
-        btnNovo.classList.remove('btn')
-        btnSalvar.classList.remove('btn')
-        btnExclui.classList.remove('btn')
-        btnVoltar.classList.remove('btn')
-        pagInicial.classList.remove('btn')
+        btnToggle1.classList.remove('btn')
+        btnToggle2.classList.remove('btn')
+        btnToggle3.classList.remove('btn')
+        btnToggle4.classList.remove('btn')
+        btnToggle5.classList.remove('btn')
         
-        textPagInicial.textContent = 'Pg. Inicial'
+        textToggle1.textContent = 'Pesquisar'
+        textToggle2.textContent = 'Baixar PDF'
+        textToggle3.textContent = 'Ent. Manual'
+        textToggle4.textContent = 'Pg. Inicial'
 
         linha3.style.display = 'block'
 
         secMenu.append(
-            btnNovo, 
+            btnToggle1, 
             linha1, 
-            btnSalvar, 
+            btnToggle2, 
             linha2, 
-            btnExclui, 
+            btnToggle3, 
             linha3, 
-            btnVoltar, 
+            btnToggle4, 
             linha4, 
-            pagInicial, 
+            btnToggle5,
+            buscaElemento 
         )
     }
 }

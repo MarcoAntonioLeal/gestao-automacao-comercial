@@ -212,7 +212,7 @@ td {
 }
 
 /*botão toogle*/
-@media (max-width: 770px) {
+@media (max-width: 750px) {
 
     #meuMenu:has(.show), #btn-toggler {
         display: block;
