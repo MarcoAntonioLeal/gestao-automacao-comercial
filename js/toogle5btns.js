@@ -11,7 +11,7 @@ const liToggle5 = document.querySelector('#liToggle5')
 
 const liLinha1 = document.querySelector('#liLinha1')
 const liLinha2 = document.querySelector('#liLinha2')
-const liLinha4 = document.querySelector('#liLinha4') || ''
+const liLinha4 = document.querySelector('#liLinha4')
 
 const btnToggle1 = document.querySelector('#btnToggle1')
 const imgToggle1 = document.querySelector('#imgToggle1')
@@ -29,8 +29,8 @@ const btnToggle4 = document.querySelector('#btnToggle4')
 const imgToggle4 = document.querySelector('#imgToggle4')
 const textToggle4 = document.querySelector('#textToggle4') || ''
 
-const btnToggle5 = document.querySelector('#btnToggle5') || ''
-const imgToggle5 = document.querySelector('#imgToggle5') || ''
+const btnToggle5 = document.querySelector('#btnToggle5')
+const imgToggle5 = document.querySelector('#imgToggle5')
 
 const linha1 = document.querySelector('#linha1')
 const linha2 = document.querySelector('#linha2')
