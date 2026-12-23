@@ -22,5 +22,5 @@ CREATE TABLE entrada_manual (
 	REFERENCES fornecedores(id),
 
 	FOREIGN KEY(produto_id)
-    	REFERENCES produtos(id)
+    REFERENCES produtos(id)
 )
