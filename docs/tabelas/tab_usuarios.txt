@@ -10,11 +10,12 @@ CREATE TABLE usuarios (
 	mod_usuarios INTEGER DEFAULT 0 CHECK(mod_usuarios IN (0, 1)), 
 	mod_caixa_pedidos INTEGER DEFAULT 0 CHECK(mod_caixa_pedidos IN (0, 1)), 
 	mod_caixa INTEGER DEFAULT 0 CHECK(mod_caixa IN (0, 1)), 
-	mod_pdv INTEGER DEFAULT 0 CHECK(mod_pdv IN (0, 1)), 
+	mod_pdv INTEGER DEFAULT 0 CHECK(mod_pdv IN (0, 1)),  
 	mod_produtos INTEGER DEFAULT 0 CHECK(mod_produtos IN (0, 1)), 
 	mod_clientes INTEGER DEFAULT 0 CHECK(mod_clientes IN (0, 1)), 
 	mod_fornecedores INTEGER DEFAULT 0 CHECK(mod_fornecedores IN (0, 1)), 
 	mod_entrada_nota INTEGER DEFAULT 0 CHECK(mod_entrada_nota IN (0, 1)),
+	mod_relatorios INTEGER DEFAULT 0 CHECK(mod_relatorios IN (0, 1)),
 	mod_config_gerais INTEGER DEFAULT 0 CHECK(mod_config_gerais IN (0, 1)), 
 	mod_parametros INTEGER DEFAULT 0 CHECK(mod_parametros IN (0, 1)),  
 

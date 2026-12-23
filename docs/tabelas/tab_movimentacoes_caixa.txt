@@ -18,7 +18,7 @@ CREATE TABLE movimentacoes_caixas (
     	REFERENCES clientes(id),
 
 	FOREIGN KEY(pedido_id)
-	REFERENCES pedidos(id),
+	REFERENCES pedidos(num_pedido),
 
 	FOREIGN KEY(turno_caixa_id)
     	REFERENCES caixas(id)

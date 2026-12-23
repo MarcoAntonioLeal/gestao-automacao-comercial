@@ -43,6 +43,6 @@ CREATE TABLE itens_pedidos (
 	REFERENCES clientes(id),
 
 	FOREIGN KEY(pedido_id)
-	REFERENCES pedidos(id)
+	REFERENCES pedidos(num_pedido)
 )
 

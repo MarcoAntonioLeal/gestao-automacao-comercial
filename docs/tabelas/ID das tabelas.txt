@@ -1,0 +1,30 @@
+========================================
+       IDENTIFICADORES DAS TABELAS
+========================================
+
+TABELA                              	| ID
+----------------------------------------
+caixas                                	| X
+clientes                             	| C
+config_gerais                     	| Sem código*
+config_operacionais     	| Sem código*
+entrada_manual          	| E
+formas_recebimento      	| R
+fluxo_produtos          	| L
+fornecedores            	| F
+grupos                  		| G
+itens_entradas          	| T
+itens_pedidos           	| I
+movimentacoes_caixa     	| M
+notas_entradas          	| N
+pedidos                 		| Número do pedido
+produtos                		| P
+unidades_venda          	| V
+usuarios                		| U
+----------------------------------------
+TOTAL DE TABELAS: 17
+
+* As tabelas config_gerais e config_operacionais não possuem campo
+  codigo. São identificadas pelo campo id.
+
+========================================

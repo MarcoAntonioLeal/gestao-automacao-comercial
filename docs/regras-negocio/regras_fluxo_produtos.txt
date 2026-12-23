@@ -31,10 +31,12 @@ Cada registro representa a movimentação de um único produto.
  ** por alteração no cadastro do produto, sendo o campo cadastro preenchido pela palavra cadastro
 
 * A SAÍDA poderá ser:
- ** MANUAL, sendo realizada manualmente pelo usuário, ou por venda, sendo o campo saida_venda_id preenchido com o número do pedido correspondente.
+ ** manual, sendo realizada manualmente pelo usuário tendo o campo manual_id preenchido com o ID do registro correspondente.
+ ** por realização de venda ou alteração de pedido de orçamento para pré-venda, sendo o campo venda_id preenchido com o número do pedido correspondente.
+ ** por alteração no cadastro do produto, sendo o campo cadastro preenchido pela palavra cadastro
 * Orçamentos não deverão gerar movimentações de estoque. A saída ocorrerá somente quando o pedido for efetivado como venda.
 * Quando uma venda for cancelada após ter gerado uma saída de estoque, o sistema deverá registrar uma nova movimentação mantendo o status SAIDA, mas com a quantidade_mov negativa. Dessa forma, ao realizar o cálculo do estoque, o valor negativo será subtraído do estoque anterior, devolvendo a quantidade ao estoque.
-* A movimentação original da venda deverá permanecer no histórico, sem ser excluída ou alterada. A nova movimentação deverá ficar vinculada ao número do pedido que originou a saída, por meio do campo saida_venda_id.
+* A movimentação original da venda deverá permanecer no histórico, sem ser excluída ou alterada. A nova movimentação deverá ficar vinculada ao número do pedido que originou a saída, por meio do campo venda_id.
 * O fluxo de produtos será administrado pelas colunas:
  ** est_anterior, onde terá o registro da movimentação anterior
  ** quantidade_mov, onde terá o registro da movimentação do produto
