@@ -18,10 +18,10 @@ CREATE TABLE fluxo_produtos (
 	REFERENCES usuarios(id), 
 
 	FOREIGN KEY(produto_id)
-    	REFERENCES produtos(id),
+    REFERENCES produtos(id),
 	
 	FOREIGN KEY(manual_id)
-    	REFERENCES entrada_manual(id),
+    REFERENCES entrada_manual(id),
 
 	FOREIGN KEY(nota_id)
 	REFERENCES notas_entradas(id),
