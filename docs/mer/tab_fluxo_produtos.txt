@@ -5,22 +5,27 @@ CREATE TABLE fluxo_produtos (
 	data_criacao TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
 	produto_id INTEGER NOT NULL,
 	status TEXT NOT NULL CHECK(status IN ('ENTRADA', 'SAIDA')),
-	operacao TEXT CHECK(operacao IN ('MANUAL')),
-	entrada_nota_id INTEGER,
-	saida_venda_id INTEGER,
+	operacao TEXT CHECK(operacao IN ('MANUAL', 'PEDIDO', 'NOTA', CADASTRO)),
+	cadastro TEXT CHECK(cadastro IN ('CADASTRO')),
+	manual_id INTEGER,
+	nota_id INTEGER,
+	venda_id INTEGER,
 	est_anterior INTEGER NOT NULL,
 	quantidade_mov INTEGER NOT NULL,
 	est_atual INTEGER NOT NULL,
 	
-	FOREIGN KEY(saida_venda_id)
-	REFERENCES pedidos(num_pedido),
-
-	FOREIGN KEY(entrada_nota_id)
-	REFERENCES notas_entradas(id),
-
 	FOREIGN KEY(criado_por)
-	REFERENCES usuarios(id),
+	REFERENCES usuarios(id), 
 
 	FOREIGN KEY(produto_id)
-    	REFERENCES produtos(id)
+    	REFERENCES produtos(id),
+	
+	FOREIGN KEY(manual_id)
+    	REFERENCES entrada_manual(id),
+
+	FOREIGN KEY(nota_id)
+	REFERENCES notas_entradas(id),
+
+	FOREIGN KEY(venda_id)
+	REFERENCES pedidos(num_pedido)
 )
