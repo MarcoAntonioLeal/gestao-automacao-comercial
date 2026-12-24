@@ -115,97 +115,6 @@ input#descricao {min-width: 60%;}
 }
 
 
-
-/*==CSS abaixo referente a grupo e unidade de venda==*/
-/*====Modal para grupo e unidade de venda====*/
-.sec-modal-menu {
-    display: flex;
-    gap: 1.3rem;
-
-    & img {
-        margin: auto;
-    }
-}
-
-.linha-modal-vertical { 
-    width: 1px; 
-    height: 50px;
-    margin: 0;
-    background-color: var(--cor-11);  
-    border: none; 
-}
-
-.sec-modal-menu > button {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-
-    height: 3.7rem;
-    width: 3.7rem;
-    border-radius: var(--radius);
-    box-shadow: 3px 3px 3px var(--cor-shadow);
-    font-size: 0.825rem;
-    color: inherit;
-    transition-duration: .5s;
-
-    &:hover {
-        background-color: var(--cor-04);
-        box-shadow: 3px 3px 3px var(--cor-shadow-hover);
-        transition-duration: .5s;
-    }
-
-    & hr {
-        width: 100%;
-        margin: auto;
-    }
-}
-
-.footer-modal-grupo {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    color: inherit;
-    background-color: var(--cor-04);
-}
-
-.footer-modal-grupo > input {
-    width: 13rem;
-    padding: 2px;
-    text-transform: uppercase;
-}
-
-.sec-modal-table {
-    width: 65%;
-    max-height: 13rem;
-    border: 1px solid var(--cor-04);
-    text-align: center;
-    overflow-y: auto;
-    background-color: var(--cor-00);
-}
-
-td {
-    width: 6rem;
-    color: inherit !important;
-
-    &.id-td{width: 15%;}
-    &.nome-td{width: 85%;}
-}
-
-
-/*==Responsividade==*/
-@media (max-width: 1203.5px) {
-    header {
-        justify-content: center;
-        margin-bottom: 1.5rem;
-    }
-
-    #sec-menu {
-        justify-content: center;
-        margin: auto;
-    }
-}
-
 /*botão toogle*/
 @media (max-width: 768px) {
 
@@ -240,5 +149,19 @@ td {
             width: 100%;
             margin: auto;
         }
+    }
+}
+
+
+/*==Responsividade==*/
+@media (max-width: 1203.5px) {
+    header {
+        justify-content: center;
+        margin-bottom: 1.5rem;
+    }
+
+    #sec-menu {
+        justify-content: center;
+        margin: auto;
     }
 }
