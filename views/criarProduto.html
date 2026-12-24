@@ -158,24 +158,28 @@
                     <hr>
 
                     <div class="preco-e-custo">
-                        <label for="estoque">Estoque:</label>
-                        <input type="text" name="estoque" id="estoque" autocomplete="off" maxlength="7" required value="0">
+                        <div>
+                            <label for="estoque">Estoque:</label>
+                            <input type="text" name="estoque" id="estoque" autocomplete="off" maxlength="7" required value="0">
 
-                        <label for="custo" class="ajusteLabel">Custo:</label>
-                        <input type="text" name="custo" id="custo" autocomplete="off" data-preco="custo" maxlength="6" class="calcValorProduto" pattern="\d+([.,]\d{1,2})?" title="Números inteiros ou com no máximo duas casas decimais" value="0">
+                            <label for="custo" class="ajusteLabel">Custo:</label>
+                            <input type="text" name="custo" id="custo" autocomplete="off" data-preco="custo" maxlength="7" class="calcValorProduto" value="0">
+                        </div>
 
                         <br>
 
-                        <label for="margem">Margem:</label>
-                        <input type="text" name="margem" id="margem" autocomplete="off" data-preco = "margem" maxlength="6" class="calcValorProduto" pattern="\d+([.,]\d{1,2})?" title="Números inteiros ou com no máximo duas casas decimais | Margem do produto não pode ser negativa">
+                        <div>
+                            <label for="margem">Margem:</label>
+                            <input type="text" name="margem" id="margem" autocomplete="off" data-preco="margem" maxlength="7" class="calcValorProduto">
 
-                        <label for="preco" class="ajusteLabel">Preço:</label>
-                        <input type="text" name="preco" id="preco" autocomplete="off" data-preco="preco" maxlength="7" class="calcValorProduto" required pattern="\d+([.,]\d{1,2})?" title="Números inteiros ou com no máximo duas casas decimais">
+                            <label for="preco" class="ajusteLabel">Preço:</label>
+                            <input type="text" name="preco" id="preco" autocomplete="off" data-preco="preco" maxlength="7" class="calcValorProduto" required>
+                        </div>
                     </div>
                 
                     <hr>
 
-                    <div class="grupo-unidade-venda">
+                    <div class="gp-un-vd">
 
                         <!--------------------------------------- GRUPOS ----------------------------------------------->
 
@@ -189,7 +193,7 @@
                         </datalist>
 
                         <!--botão modal para criacao de grupo-->
-                        <button type="button" class="btn btn-criar-grupo-unidade-venda action-grupo" data-bs-toggle="modal" data-bs-target="#staticGrupo" data-bs-placement="top">
+                        <button type="button" class="btn btn-criar-gp-un-vd action-grupo" data-bs-toggle="modal" data-bs-target="#staticGrupo" data-bs-placement="top">
 
                             <img src="../img/+.svg" alt="" class="icon-xs">
 
@@ -283,7 +287,7 @@
                         <!--------------------------------------- UNIDADES DE VENDA ----------------------------------------------->
                 
                         <div>
-                            <label for="unidadeVenda" class="ms-4">Unidade Venda:</label>
+                            <label for="unidadeVenda" class="ajusteLabel">Unidade Venda:</label>
                             <select name="unidadeVenda" id="unidadeVenda">
                                 <option value="un" selected>un</option>
                                 <option value="pc">kg</option>
@@ -294,7 +298,7 @@
                         </div>
 
                         <!--botão modal para criacao de unidade de venda-->
-                        <button type="button" class="btn btn-criar-grupo-unidade-venda action-unidade-venda" data-bs-toggle="modal" data-bs-target="#staticUnidadeVenda" data-bs-placement="top">
+                        <button type="button" class="btn btn-criar-gp-un-vd action-unidade-venda" data-bs-toggle="modal" data-bs-target="#staticUnidadeVenda" data-bs-placement="top">
 
                             <img src="../img/+.svg" alt="" class="icon-xs">
 
@@ -384,25 +388,27 @@
                                 </div>
                             </div>
                         </div>
-                        
-                        <div class="fornecedores">
-                            <label for="fornecedor" class="ms-4">Fornecedores:</label>
-                            <select name="fornecedor" id="fornecedor">
-                            <!--linha de molde-->
-                                <option value="NULL"></option>
-                                <option value="fornecedor 01">fornecedor 01</option>
-                                <option value="fornecedor 02">fornecedor 02</option>
-                            <!--linha de molde-->
-                            </select>
-                        </div>
+                    </div>
+
+                    <br>
+
+                    <div class="fornecedores">
+                        <label for="fornecedor">Fornecedores:</label>
+                        <select name="fornecedor" id="fornecedor">
+                        <!--linha de molde-->
+                            <option selected disabled></option>
+                            <option value="fornecedor 01">fornecedor 01</option>
+                            <option value="fornecedor 02">fornecedor 02</option>
+                        <!--linha de molde-->
+                        </select>
                     </div>
 
                     <br>
                 
                     <div>
-                        <label for="obsProduto" class="mt-2">Observações do produto:</label>
+                        <label for="obsProduto">Observações do produto:</label>
                         <br>
-                        <textarea name="obsProduto" id="obsProduto" maxlength="100" rows="3" cols="50"></textarea>
+                        <textarea name="obsProduto" id="obsProduto" maxlength="100"></textarea>
                     </div>
                 </fieldset>
             </form>

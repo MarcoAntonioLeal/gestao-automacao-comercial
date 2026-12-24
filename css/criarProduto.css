@@ -43,21 +43,13 @@ ul {
 
 
 /*==Formulario para criar produto==*/
-.sec-cadastro {
-    
-}
-
 .ajusteLabel {margin-left: 1rem;}
 
-input, select {
-    height: 100%;
-    margin-bottom: 1rem;
-}
 
 .codigo-e-status {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
 
     & #codigo {
         width: 5rem;
@@ -74,23 +66,31 @@ input, select {
     & #ativo-inativo{
         width: 3rem;
         height: 1.3rem;
-        margin: 0;
     }
 }
 
 input#descricao {min-width: 60%;}
 
-.preco-e-custo > input, select {
-    width: 5rem;
+.preco-e-custo { 
+    display: flex;
+    flex-direction: column;
+
+    & div {
+        display: inherit;
+        align-items: center;
+    }
+
+    & label {margin-right: 4px;}
+    & input {width: 5rem; }
 }
 
-.grupo-unidade-venda {
+.gp-un-vd {
     display: flex; 
     align-items: center;
     flex-wrap: wrap;
     gap: 5px;
 
-    & .btn-criar-grupo-unidade-venda {
+    & .btn-criar-gp-un-vd {
         display: inherit;
         justify-content: center;
         align-items: inherit;
@@ -98,23 +98,22 @@ input#descricao {min-width: 60%;}
         height: 1.8rem;
         background-color: var(--cor-06);
     }
+
+    & select {width: 5rem;}
 }
 
 
 /*====Fornecedores====*/
-.fornecedores > select {
-    width: 15rem;
+.fornecedores {
+    margin: .5rem 0;
+    & select {width: 15rem;}
+} 
+
+#obsProduto {
+    height: 7rem;
+    min-width: 60%;
 }
 
-
-/*====Modal====*/
-.modal-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    & button {width: 6rem;}
-}
 
 
 /*==CSS abaixo referente a grupo e unidade de venda==*/
