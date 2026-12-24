@@ -1,83 +1,83 @@
 /*---------------- Para unidade de venda ---------------*/
 
 // -- menu unidade de venda -- //
-const btnNovaUnidadeVenda = document.querySelector('.btn-nova-unidadeVenda')
-const btnCancelarUnidadeVenda = document.querySelector('.btn-cancelar-unidadeVenda')
-const btnSalvarUnidadeVenda = document.querySelector('.btn-salvar-unidadeVenda')
-const btnExcluirUnidadeVenda = document.querySelector('.btn-excluir-unidadeVenda ')
-const nomeUnidadeVenda = document.querySelector('#nomeUnidadeVenda')
+const btnNovaUnVd = document.querySelector('.btn-nova-unVd')
+const btnCancelarUnVd = document.querySelector('.btn-cancelar-unVd')
+const btnSalvarUnVd = document.querySelector('.btn-salvar-unVd')
+const btnExcluirUnVd = document.querySelector('.btn-excluir-unVd ')
+const nomeUnVd = document.querySelector('#nomeUnVd')
 const unidadeVenda = document.querySelectorAll('.unidadeVenda')
 
 //ao entrar no modulo de unidade de venda
-const btnAbrirModalUnidadeVenda = document.querySelector('.action-unidade-venda')
-btnAbrirModalUnidadeVenda.addEventListener('click', () => {
+const btnAbrirModalUnVd = document.querySelector('.action-un-vd')
+btnAbrirModalUnVd.addEventListener('click', () => {
 
-    add_disabled(btnCancelarUnidadeVenda, btnSalvarUnidadeVenda, btnExcluirUnidadeVenda, nomeUnidadeVenda)
+    add_disabled(btnCancelarUnVd, btnSalvarUnVd, btnExcluirUnVd, nomeUnVd)
 
-    nomeUnidadeVenda.value = ''
+    nomeUnVd.value = ''
 
-    remove_disabled(btnNovaUnidadeVenda)
+    remove_disabled(btnNovaUnVd)
     unidadeVenda.forEach(element => element.checked = '')
     unidadeVenda.forEach(element => element.classList.remove('disabled'))
 })
 
 document.addEventListener('click', event => {
-    const btnMenuUnidadeVenda = event.target.closest('.btn-menu-unidadeVenda')
-    if(!btnMenuUnidadeVenda) return
+    const btnMenuUnVd = event.target.closest('.btn-menu-unVd')
+    if(!btnMenuUnVd) return
 
-    const btnMenuUnidadeData = btnMenuUnidadeVenda.dataset.btnUnidadeVenda
+    const btnMenuUnData = btnMenuUnVd.dataset.btnUnVd
 
     //nova unidade de venda
-    if(btnMenuUnidadeData === 'novo') {
-        remove_disabled(btnCancelarUnidadeVenda, nomeUnidadeVenda)
-        add_disabled(btnNovaUnidadeVenda, btnExcluirUnidadeVenda)
+    if(btnMenuUnData === 'novo') {
+        remove_disabled(btnCancelarUnVd, nomeUnVd)
+        add_disabled(btnNovaUnVd, btnExcluirUnVd)
         unidadeVenda.forEach(element => element.checked = '')
         unidadeVenda.forEach(element => element.classList.add('disabled'))
-        nomeUnidadeVenda.focus()
+        nomeUnVd.focus()
         
     //cancelar unidade de venda
-    } else if(btnMenuUnidadeData === 'cancelar') {
+    } else if(btnMenuUnData === 'cancelar') {
 
-        add_disabled(btnCancelarUnidadeVenda, btnSalvarUnidadeVenda, btnExcluirUnidadeVenda, nomeUnidadeVenda)
+        add_disabled(btnCancelarUnVd, btnSalvarUnVd, btnExcluirUnVd, nomeUnVd)
 
-        nomeUnidadeVenda.value = ''
+        nomeUnVd.value = ''
 
-        remove_disabled(btnNovaUnidadeVenda)
+        remove_disabled(btnNovaUnVd)
         unidadeVenda.forEach(element => element.checked = '')
         unidadeVenda.forEach(element => element.classList.remove('disabled'))
         
     //salvar unidade de venda
-    } else if(btnMenuUnidadeData === 'salvar') {
-        remove_disabled(btnNovaUnidadeVenda)
+    } else if(btnMenuUnData === 'salvar') {
+        remove_disabled(btnNovaUnVd)
         unidadeVenda.forEach(element => element.classList.remove('disabled'))
         
-        nomeUnidadeVenda.value = ''
+        nomeUnVd.value = ''
         
-        add_disabled(btnSalvarUnidadeVenda, btnCancelarUnidadeVenda, nomeUnidadeVenda)
+        add_disabled(btnSalvarUnVd, btnCancelarUnVd, nomeUnVd)
 
     //excluir unidade de venda
-    } else if(btnMenuUnidadeData === 'excluir') {
-        remove_disabled(btnNovaUnidadeVenda)
+    } else if(btnMenuUnData === 'excluir') {
+        remove_disabled(btnNovaUnVd)
 
         unidadeVenda.forEach(element => element.checked = '')
         
-        add_disabled(btnExcluirUnidadeVenda, btnCancelarUnidadeVenda)
+        add_disabled(btnExcluirUnVd, btnCancelarUnVd)
     }
 })
 
 //input unidade de venda
 unidadeVenda.forEach(event => {
     event.addEventListener('change', () => {
-        remove_disabled(btnExcluirUnidadeVenda, btnCancelarUnidadeVenda)
-        add_disabled(btnNovaUnidadeVenda)
+        remove_disabled(btnExcluirUnVd, btnCancelarUnVd)
+        add_disabled(btnNovaUnVd)
     })
 })
 
 //evento para liberar o botao de salvar unidade de venda
-nomeUnidadeVenda.addEventListener('input', () => {
-    if(nomeUnidadeVenda.value.trim() === '') {
-        add_disabled(btnSalvarUnidadeVenda)
+nomeUnVd.addEventListener('input', () => {
+    if(nomeUnVd.value.trim() === '') {
+        add_disabled(btnSalvarUnVd)
     } else {
-        remove_disabled(btnSalvarUnidadeVenda)
+        remove_disabled(btnSalvarUnVd)
     }
 })
