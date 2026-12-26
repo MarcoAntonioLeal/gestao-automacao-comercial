@@ -11,9 +11,9 @@ CREATE TABLE config_operacionais (
 	
 	/*configurações para envio de e-mail automática*/
 	email_principal TEXT,
-	smtp TEXT NOT NULL DEFAULT 'smtp.gmail.com',
-	porta INTEGER NOT NULL DEFAULT 587 CHECK(porta > 0),
-	protocolo_seguranca TEXT NOT NULL DEFAULT 'TLS' CHECK(protocolo_seguranca IN ('TLS', 'SSL')),
+	smtp TEXT DEFAULT 'smtp.gmail.com',
+	porta INTEGER DEFAULT 587 CHECK(porta > 0),
+	protocolo_seguranca TEXT DEFAULT 'TLS' CHECK(protocolo_seguranca IN ('TLS', 'SSL')),
 	senha_app TEXT,
 	
 	/*outras configurações*/

@@ -27,6 +27,8 @@ input, select {
 
 label {font-weight: normal;}
 
+.ajusteDeLinha {display: none;}
+
 h5 {
     margin-bottom: 1rem;
     font-weight: bold;
@@ -69,4 +71,8 @@ h6 {font-weight: bold;}
         justify-content: center;
         margin: auto;
     }
+}
+
+@media (max-width: 375px) {
+    .ajusteDeLinha {display: block;}
 }
