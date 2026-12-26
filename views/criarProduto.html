@@ -134,7 +134,7 @@
                 <fieldset>
                     <legend>Produto</legend>
                     
-                    <div class="codigo-e-status">
+                    <section class="codigo-e-status">
                         <div>
                             <label for="codigo">Código:</label>
                             <input type="text" name="codigo" id="codigo" class="disabled" readonly>
@@ -144,61 +144,75 @@
                             <input class="form-check-input" type="checkbox" role="switch" id="ativo-inativo" checked>
                             <label class="form-check-label" for="ativo-inativo">Ativo</label>
                         </div>
-                    </div>
+                    </section>
 
                     <br>
 
-                    <div>
-                        <label for="descricao">Descrição:</label>
-                        <input type="text" name="descricao" id="descricao" autocomplete="off" maxlength="100" required>
+                    <section>
+                        <div>
+                            <label for="descricao">Descrição:</label>
+                            <input type="text" name="descricao" id="descricao" autocomplete="off" maxlength="100" required>
+                        </div>
+
+                        <br>
                             
-                        <label for="cod-barras" class="ajusteLabel">Código de Barras:</label>
-                        <input type="text" name="cod-barras" id="cod-barras" autocomplete="off" maxlength="14" minlength="8">
-                    </div>
+                        <div>
+                            <label for="cod-barras">Código de Barras:</label>
+                            <input type="text" name="cod-barras" id="cod-barras" autocomplete="off" maxlength="14" minlength="8">
+                        </div>
+                    </section>
 
                     <hr>
 
-                    <div class="preco-e-custo">
+                    <section class="preco-e-custo">
                         <div>
-                            <label for="estoque">Estoque:</label>
-                            <input type="text" name="estoque" id="estoque" autocomplete="off" maxlength="7" required value="0">
+                            <div>
+                                <label for="estoque">Estoque:</label>
+                                <input type="text" name="estoque" id="estoque" autocomplete="off" maxlength="7" required value="0">
+                            </div>
 
-                            <label for="custo" class="ajusteLabel">Custo:</label>
-                            <input type="text" name="custo" id="custo" autocomplete="off" data-preco="custo" maxlength="7" class="calcValorProduto" value="0">
+                            <div>
+                                <label for="custo">Custo:</label>
+                                <input type="text" name="custo" id="custo" autocomplete="off" data-preco="custo" maxlength="7" class="calcValorProduto" value="0">
+                            </div>
                         </div>
 
                         <br>
 
                         <div>
-                            <label for="margem">Margem:</label>
-                            <input type="text" name="margem" id="margem" autocomplete="off" data-preco="margem" maxlength="7" class="calcValorProduto">
+                            <div>
+                                <label for="margem">Margem:</label>
+                                <input type="text" name="margem" id="margem" autocomplete="off" data-preco="margem" maxlength="7" class="calcValorProduto">
+                            </div>
 
-                            <label for="preco" class="ajusteLabel">Preço:</label>
-                            <input type="text" name="preco" id="preco" autocomplete="off" data-preco="preco" maxlength="7" class="calcValorProduto" required>
+                            <div>
+                                <label for="preco">Preço:</label>
+                                <input type="text" name="preco" id="preco" autocomplete="off" data-preco="preco" maxlength="7" class="calcValorProduto" required>
+                            </div>
                         </div>
-                    </div>
+                    </section>
                 
                     <hr>
 
-                    <div class="gp-un-vd">
+                    <section class="gp-un-vd">
 
                         <!--------------------------------------- GRUPOS ----------------------------------------------->
 
-                        <label for="grupo">Grupos:</label>
-                        <input list="grupos" name="grupo" id="grupo" autocomplete="off">
-                        <datalist id="grupos">
-                        <!--linha de molde-->
-                            <option value="blusas"></option>
-                            <option value="bolsas"></option>
-                        <!--linha de molde-->
-                        </datalist>
+                        <div class="div-un-vd">
+                            <label for="grupo">Grupos:</label>
+                            <input list="grupos" name="grupo" id="grupo" autocomplete="off">
+                            <datalist id="grupos">
+                            <!--linha de molde-->
+                                <option value="blusas"></option>
+                                <option value="bolsas"></option>
+                            <!--linha de molde-->
+                            </datalist>
 
-                        <!--botão modal para criacao de grupo-->
-                        <button type="button" class="btn btn-criar-gp-un-vd action-grupo" data-bs-toggle="modal" data-bs-target="#staticGrupo" data-bs-placement="top">
-
-                            <img src="../img/+.svg" alt="" class="icon-xs">
-
-                        </button> 
+                            <!--botão modal para criacao de grupo-->
+                            <button type="button" class="btn btn-criar-gp-un-vd action-grupo" data-bs-toggle="modal" data-bs-target="#staticGrupo" data-bs-placement="top">
+                                <img src="../img/+.svg" alt="" class="icon-xs">
+                            </button>
+                        </div>
 
                         <!-- Modal para criar novo grupo--> 
                         <div class="modal fade" id="staticGrupo" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="grupoLabel" aria-hidden="true">
@@ -287,8 +301,8 @@
                         
                         <!--------------------------------------- UNIDADES DE VENDA ----------------------------------------------->
                 
-                        <div>
-                            <label for="unidadeVenda" class="ajusteLabel">Unidade Venda:</label>
+                        <div class="div-un-vd">
+                            <label for="unidadeVenda">Unidade Venda:</label>
                             <select name="unidadeVenda" id="unidadeVenda">
                                 <option value="un" selected>un</option>
                                 <option value="pc">kg</option>
@@ -296,14 +310,14 @@
                                 <option value="ml">ml</option>
                                 <option value="m">m</option>
                             </select>  
-                        </div>
-
-                        <!--botão modal para criacao de unidade de venda-->
-                        <button type="button" class="btn btn-criar-gp-un-vd action-un-vd" data-bs-toggle="modal" data-bs-target="#staticUnVd" data-bs-placement="top">
+                        
+                            <!--botão modal para criacao de unidade de venda-->
+                            <button type="button" class="btn btn-criar-gp-un-vd action-un-vd" data-bs-toggle="modal" data-bs-target="#staticUnVd" data-bs-placement="top">
 
                             <img src="../img/+.svg" alt="" class="icon-xs">
 
-                        </button> 
+                            </button> 
+                        </div>
 
                         <!--Modal para criar nova unidade de venda--> 
                         <div class="modal fade" id="staticUnVd" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="unVdLabel" aria-hidden="true">
@@ -389,7 +403,7 @@
                                 </div>
                             </div>
                         </div>
-                    </div>
+                    </section>
 
                     <br>
 

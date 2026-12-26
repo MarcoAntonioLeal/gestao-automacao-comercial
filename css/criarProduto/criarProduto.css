@@ -43,9 +43,6 @@ ul {
 
 
 /*==Formulario para criar produto==*/
-.ajusteLabel {margin-left: 1rem;}
-
-
 .codigo-e-status {
     display: flex;
     justify-content: space-between;
@@ -75,12 +72,13 @@ input#descricao {min-width: 60%;}
     display: flex;
     flex-direction: column;
 
-    & div {
+    & > div {
         display: inherit;
         align-items: center;
+        gap: 1rem;
+        flex-wrap: wrap;
     }
 
-    & label {margin-right: 4px;}
     & input {width: 5rem; }
 }
 
@@ -88,7 +86,7 @@ input#descricao {min-width: 60%;}
     display: flex; 
     align-items: center;
     flex-wrap: wrap;
-    gap: 5px;
+    gap: 1.5rem;
 
     & .btn-criar-gp-un-vd {
         display: inherit;
@@ -102,6 +100,11 @@ input#descricao {min-width: 60%;}
     & select {width: 5rem;}
 }
 
+.div-un-vd {
+    display: flex;
+    align-items: center;
+    gap: 5px;  
+}
 
 /*====Fornecedores====*/
 .fornecedores {
@@ -114,6 +117,19 @@ input#descricao {min-width: 60%;}
     min-width: 60%;
 }
 
+
+/*==Responsividade==*/
+@media (max-width: 1225px) {
+    header {
+        justify-content: center;
+        margin-bottom: 1.5rem;
+    }
+
+    #sec-menu {
+        justify-content: center;
+        margin: auto;
+    }
+}
 
 /*botão toogle*/
 @media (max-width: 768px) {
@@ -150,18 +166,10 @@ input#descricao {min-width: 60%;}
             margin: auto;
         }
     }
+
+    #obsProduto {min-width: 100%;}
 }
 
-
-/*==Responsividade==*/
-@media (max-width: 1203.5px) {
-    header {
-        justify-content: center;
-        margin-bottom: 1.5rem;
-    }
-
-    #sec-menu {
-        justify-content: center;
-        margin: auto;
-    }
+@media (max-width: 350px) {
+    #grupo {width: 10rem;}
 }
