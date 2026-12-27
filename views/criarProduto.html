@@ -83,26 +83,26 @@
             </button>
 
             <!--modal p/ confimar a exclusão-->
-        <div class="modal fade" id="staticExcluir" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalExcluir" aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered modal-sm">
-                <div class="modal-content">
+            <div class="modal fade" id="staticExcluir" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalExcluir" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-sm">
+                    <div class="modal-content">
 
-                    <div class="modal-body">
-                        Deseja mesmo excluir esse produto ?
-                    </div>
+                        <div class="modal-body">
+                            Deseja mesmo excluir esse produto ?
+                        </div>
 
-                    <div class="modal-footer">
-                        <button type="button" class="btn btn-primary" data-bs-dismiss="modal" data-confirma="true">
-                            Confirmar
-                        </button>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-primary" data-bs-dismiss="modal" data-confirma="true">
+                                Confirmar
+                            </button>
 
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
-                            Voltar
-                        </button>
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                                Voltar
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
 
             <hr class="linha-vertical" id="linha3">
 
@@ -229,8 +229,36 @@
 
                                     <div class="modal-body">
 
-                                        <!--Modal menu do grupo-->
-                                        <section class="sec-modal-menu">
+                                        <!-------------Modal menu do grupo---------------->
+
+                                        <button class="navbar-toggler shadow-none navbar btn-toggler-gp-un"
+                                        type="button"
+                                        id="btn-toggler-grupo"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#menuGrupo"
+                                        aria-controls="#menuGrupo"
+                                        aria-expanded="false"
+                                        aria-label="Abrir menu">
+
+                                            <span class="navbar-toggler-icon"></span>
+                                        </button>
+
+                                        <div class="collapse" id="menuGrupo">
+                                            <ul>
+                                                <li id="liToggle1Gp"></li>
+                                                <li id="liLinha1Gp"></li>
+                                                <li id="liToggle2Gp"></li>
+                                                <li id="liLinha2Gp"></li>
+                                                <li id="liToggle3Gp"></li>
+                                            </ul>
+
+                                            <ul class="segundoMenu">
+                                                <li id="liLinha3Gp"></li>
+                                                <li id="liToggle4Gp"></li>
+                                            </ul>
+                                        </div>
+
+                                        <section class="sec-modal-menu" id="sec-modal-Gp">
 
                                             <button type="button" class="borda btn-novo-gp btn-menu-gp" data-btn-menu-gp="novo">
                                                 <img src="../img/grupo.svg" alt="" class="icon-s">
@@ -241,7 +269,7 @@
                                                 </div>
                                             </button>
 
-                                            <hr class="linha-modal-vertical">
+                                            <hr class="linha-modal-vertical" id="linha1Gp">
 
                                             <button type="button" class="borda btn-cancelar-gp btn-menu-gp" data-btn-menu-gp="cancelar">
                                                 <img src="../img/cancelar.svg" alt="" class="icon-s">
@@ -252,7 +280,7 @@
                                                 </div>
                                             </button>
 
-                                            <hr class="linha-modal-vertical">
+                                            <hr class="linha-modal-vertical" id="linha2Gp">
 
                                             <button type="button" class="borda btn-salvar-gp btn-menu-gp" data-btn-menu-gp="salvar">
                                                 <img src="../img/salvar.svg" alt="" class="icon-s">
@@ -263,7 +291,7 @@
                                                 </div>
                                             </button>
 
-                                            <hr class="linha-modal-vertical">
+                                            <hr class="linha-modal-vertical" id="linha3Gp">
 
                                             <button type="button" class="borda btn-excluir-gp btn-menu-gp" data-btn-menu-gp="excluir">
                                                 <img src="../img/excluir.svg" alt="" class="icon-s">
@@ -281,8 +309,8 @@
                                             <input type="text" name="nomeGrupo" id="nomeGrupo" autocomplete="off" maxlength="18" placeholder="grupo...">
                                         </section>
 
-                                        <section class="sec-modal-table">
-                                            <table class="table table-striped">
+                                        <section class="table-responsive sec-modal-table">
+                                            <table class="table table-striped table-bordered">
                                                 <!--linha de molde-->
                                                 <tr>
                                                     <td>
@@ -334,8 +362,36 @@
 
                                     <div class="modal-body">
 
-                                        <!--Modal menu unidade de venda-->
-                                        <section class="sec-modal-menu">
+                                        <!-------------Modal menu unidade de venda---------------->
+
+                                        <button class="navbar-toggler shadow-none navbar btn-toggler-gp-un"
+                                        type="button"
+                                        id="btn-toggler-UnVd"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#menuUnVd"
+                                        aria-controls="#menuUnVd"
+                                        aria-expanded="false"
+                                        aria-label="Abrir menu">
+
+                                            <span class="navbar-toggler-icon"></span>
+                                        </button>
+
+                                        <div class="collapse" id="menuUnVd">
+                                            <ul>
+                                                <li id="liToggle1UnVd"></li>
+                                                <li id="liLinha1UnVd"></li>
+                                                <li id="liToggle2UnVd"></li>
+                                                <li id="liLinha2UnVd"></li>
+                                                <li id="liToggle3UnVd"></li>
+                                            </ul>
+
+                                            <ul class="segundoMenu">
+                                                <li id="liLinha3UnVd"></li>
+                                                <li id="liToggle4UnVd"></li>
+                                            </ul>
+                                        </div>
+
+                                        <section class="sec-modal-menu" id="sec-modal-UnVd">
 
                                             <button type="button" class="borda btn-nova-unVd btn-menu-unVd" data-btn-un-vd="novo">
                                                 <img src="../img/grupo.svg" alt="" class="icon-s">
@@ -346,7 +402,7 @@
                                                 </div>
                                             </button>
 
-                                            <hr class="linha-modal-vertical">
+                                            <hr class="linha-modal-vertical" id="linha1UnVd">
 
                                                 <button type="button" class="borda btn-cancelar-unVd btn-menu-unVd" data-btn-un-vd="cancelar">
                                                 <img src="../img/cancelar.svg" alt="" class="icon-s">
@@ -357,7 +413,7 @@
                                                 </div>
                                             </button>
 
-                                            <hr class="linha-modal-vertical">
+                                            <hr class="linha-modal-vertical" id="linha2UnVd">
 
                                             <button type="button" class="borda btn-salvar-unVd btn-menu-unVd" data-btn-un-vd="salvar">
                                                 <img src="../img/salvar.svg" alt="" class="icon-s">
@@ -368,7 +424,7 @@
                                                 </div>
                                             </button>
 
-                                            <hr class="linha-modal-vertical">
+                                            <hr class="linha-modal-vertical" id="linha3UnVd">
 
                                             <button type="button" class="borda btn-excluir-unVd btn-menu-unVd" data-btn-un-vd="excluir">
                                                 <img src="../img/excluir.svg" alt="" class="icon-s">
@@ -386,8 +442,8 @@
                                             <input type="text" name="nomeUnVd" id="nomeUnVd" autocomplete="off" maxlength="18" placeholder="Unidade de Venda...">
                                         </section>
 
-                                        <section class="sec-modal-table">
-                                            <table class="table table-striped">
+                                        <section class="table-responsive sec-modal-table">
+                                            <table class="table table-striped table-bordered">
                                                 <!--linha de molde-->
                                                 <tr>
                                                     <td>
@@ -437,8 +493,9 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
-    <script src="../js/criarProduto/criarProduto.js" defer></script>
+    <script src="../js/criarProduto/criarProduto.js"></script>
     <script src="../js/criarProduto/criarGrupo.js"></script>
     <script src="../js/criarProduto/criarUnVenda.js"></script>
     <script src="../js/toogle5btns.js"></script>
+    <script src="../js/criarProduto/toogle4btnsGpUn.js"></script>
 </body>                              

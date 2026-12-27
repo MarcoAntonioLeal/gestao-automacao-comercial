@@ -39,8 +39,10 @@ ul {
     margin-bottom: -5px;    
     padding: 0;
     list-style-type: none;
+    margin-top: 1.2rem;
+    
+    &.segundoMenu {gap: 0;}
 }
-
 
 /*==Formulario para criar produto==*/
 .codigo-e-status {
@@ -170,6 +172,4 @@ input#descricao {min-width: 60%;}
     #obsProduto {min-width: 100%;}
 }
 
-@media (max-width: 350px) {
-    #grupo {width: 10rem;}
-}
+@media (max-width: 350px) {#grupo {width: 10rem;}}

@@ -2,9 +2,21 @@
 /*====Modal para grupo e unidade de venda====*/
 .sec-modal-menu {
     display: flex;
+    justify-content: center;
     gap: 1.3rem;
 
     & img {margin: auto;}
+}
+
+/*====Botão Toggler====*/
+button.btn-toggler-gp-un {
+    display: none;
+    width: 3rem;
+    height: 3rem;
+    margin: auto;
+    background-color: var(--cor-04);
+
+    & .navbar-toggler-icon {width: 1.5rem;}
 }
 
 .linha-modal-vertical { 
@@ -47,7 +59,6 @@
     flex-direction: column;
     align-items: flex-start;
     color: inherit;
-    background-color: var(--cor-04);
 }
 
 .footer-modal-grupo > input {
@@ -57,12 +68,10 @@
 }
 
 .sec-modal-table {
-    width: 65%;
+    width: 100%;
     max-height: 13rem;
-    border: 1px solid var(--cor-04);
-    text-align: center;
     overflow-y: auto;
-    background-color: var(--cor-00);
+    border: 1px solid var(--cor-04);
 }
 
 td {
@@ -73,4 +82,41 @@ td {
     &.nome-td{width: 85%;}
 }
 
-/*410 p/ tooggle*/
+
+/*botão toogle*/
+@media (max-width: 415px) {
+    #menuGrupo:has(.show), #btn-toggler-grupo, #menuUnVd:has(.show), #btn-toggler-UnVd {
+        display: block;
+    }
+
+    .linha-vertical {height: 5rem;}
+
+    #menuGrupo  button, #menuUnVd button {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        align-items: center;
+
+        height: 3.7rem;
+        width: 3.7rem;
+
+        border: 1px solid var(--cor-12) !important;
+        border-radius: var(--radius);
+        box-shadow: 3px 3px 3px var(--cor-shadow);
+        font-size: 0.825rem;
+        color: inherit;
+        transition-duration: .5s !important;
+
+        &:hover {
+            background-color: var(--cor-04) !important;
+            box-shadow: 3px 3px 3px var(--cor-shadow-hover);
+            transition-duration: .5s;
+        }  
+
+        & hr {
+            width: 100%;
+            margin: auto;
+            padding: 0;
+        }
+    }
+}
