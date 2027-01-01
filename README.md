@@ -1,7 +1,7 @@
 # Projeto de Gestão e Automação Comercial
 
 # 🦋 Say System 
-🚧 Projeto em desenvolvimento - Versão 1.0
+🚧 Projeto em desenvolvimento - Versão 2.0
 
 <img width="1902" height="853" alt="image" src="https://github.com/user-attachments/assets/d5f5966a-fd3e-4198-9aa3-d621e0f241a3" />
 
@@ -118,13 +118,19 @@ Dessa forma o usuário poderá instalar e utilizar o sistema de gestão diretame
 
 # 🗄️ Banco de Dados e Documentação Técnica
 
-### Tabelas e modelo entidade-relacionamento encontram-se na pasta:
+### Tabelas encontram-se na pasta:
 
-- /docs/mer
+- /docs/tabelas
 
 ### Documentação Técnica encontra-se na pasta:
 
 - /docs/regras-negocio
+
+---
+
+## ⚙️ APIs utilizados
+
+[Awesomeapi](https://awesomeapi.com.br/)
 
 ---
 
@@ -148,6 +154,8 @@ O projeto está sendo desenvolvido inicialmente pelo front-end, área na qual po
 - [X] Usuários
 - [X] Configuração Geral
 - [X] Configuração Operacional
+
+---
 
 ## 🚀 Versão 2.0 - Interface e Módulos de Cadastro
 
