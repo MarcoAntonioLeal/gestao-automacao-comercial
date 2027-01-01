@@ -152,7 +152,7 @@
 
                         <div>
                             <label for="">Tipo Pessoa:</label>
-                            <select name="tipo_pessoa" id="tipo_pessoa">
+                            <select name="tipo_pessoa" id="tipo_pessoa" required>
                                 <option value="PF">Física</option>
                                 <option value="PJ">Jurídica</option>
                             </select>
@@ -195,9 +195,8 @@
                             class="validation-number"
                             autocomplete="off" 
                             maxlength="9" 
-                            required 
                             pattern="[0-9]{5}-[0-9]{3}" 
-                            title="Digite somente números">
+                            title="CEP incorreto">
                         </div>
 
                         <div>
@@ -206,8 +205,7 @@
                             <input type="text" 
                             name="rua" 
                             id="rua" 
-                            autocomplete="off" 
-                            required>
+                            autocomplete="off" >
                         </div>
 
                         <div>
@@ -218,7 +216,6 @@
                             id="cidade" 
                             class="validation-text"
                             autocomplete="off" 
-                            required 
                             pattern="[A-Za-zÀ-ÖØ-öø-ÿ ]+" 
                             title="Digite somente texto">
                         </div>
@@ -231,7 +228,6 @@
                             id="bairro" 
                             class="validation-text"
                             autocomplete="off" 
-                            required 
                             pattern="[A-Za-zÀ-ÖØ-öø-ÿ ]+" 
                             title="Digite somente texto">
 
@@ -245,9 +241,8 @@
                             class="validation-text"
                             autocomplete="off" 
                             maxlength="2" 
-                            required 
-                            pattern="[A-Za-z]+" 
-                            title="Digite somente texto">
+                            pattern="[A-Za-z]{2,}" 
+                            title="UF inválido">
                         </div>
                     </section>
 
