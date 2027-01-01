@@ -132,7 +132,7 @@ Dessa forma o usuário poderá instalar e utilizar o sistema de gestão diretame
 
 [AwesomeAPI](https://awesomeapi.com.br/)
 
-[OpenCNPJ](https://kitana.opencnpj.com)
+[OpenCNPJ](https://opencnpj.com/api)
 
 ---
 
