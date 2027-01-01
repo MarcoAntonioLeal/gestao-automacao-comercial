@@ -128,9 +128,11 @@ Dessa forma o usuário poderá instalar e utilizar o sistema de gestão diretame
 
 ---
 
-## ⚙️ APIs utilizados
+## ⚙️ APIs utilizadas
 
 [AwesomeAPI](https://awesomeapi.com.br/)
+
+[OpenCNPJ](https://kitana.opencnpj.com)
 
 ---
 
