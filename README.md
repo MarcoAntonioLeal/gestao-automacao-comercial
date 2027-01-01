@@ -130,7 +130,7 @@ Dessa forma o usuário poderá instalar e utilizar o sistema de gestão diretame
 
 ## ⚙️ APIs utilizados
 
-[Awesomeapi](https://awesomeapi.com.br/)
+[AwesomeAPI](https://awesomeapi.com.br/)
 
 ---
 
