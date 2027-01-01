@@ -89,6 +89,40 @@ validationNumber.forEach(element => {
     })
 })
 
+//API cep
+const cep = document.querySelector('#cep')
+const rua = document.querySelector('#rua')
+const cidade = document.querySelector('#cidade')
+const bairro = document.querySelector('#bairro')
+const uf = document.querySelector('#uf')
+
+async function buscarCep(cep) {
+    const resultado = await fetch(`https://cep.awesomeapi.com.br/json/${cep}`).then(res => res = res.json())
+    dadosCep(resultado)
+}
+
+function dadosCep(dados) {
+    
+    if(dados.code == 'invalid' || dados.code == 'not_found') {
+        rua.value = ''
+        cidade.value = ''
+        bairro.value = ''
+        uf.value = ''
+
+        cep.reportValidity()
+        return
+    }
+
+    rua.value = dados.address
+    cidade.value = dados.city
+    bairro.value = dados.district
+    uf.value = dados.state
+}
+
+cep.addEventListener('blur', () => {
+    buscarCep(cep.value)
+})
+
 const btnSalvar = document.querySelector('#btnSalvar')
 const form = document.querySelector('form')
 const modal = new bootstrap.Modal(document.getElementById('idInvalido'))
