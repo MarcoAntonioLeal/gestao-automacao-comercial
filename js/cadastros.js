@@ -89,35 +89,54 @@ validationNumber.forEach(element => {
     })
 })
 
-//API cep
+//API cep e cnpj
+const razao = document.querySelector('#razao')
 const cep = document.querySelector('#cep')
 const rua = document.querySelector('#rua')
 const cidade = document.querySelector('#cidade')
 const bairro = document.querySelector('#bairro')
 const uf = document.querySelector('#uf')
+const telFixo = document.querySelector('#telFixo')
+const email01 = document.querySelector('#email01')
 
 async function buscarCep(cep) {
-    const resultado = await fetch(`https://cep.awesomeapi.com.br/json/${cep}`).then(res => res = res.json())
-    dadosCep(resultado)
+    const resultadoCep = await fetch(`https://cep.awesomeapi.com.br/json/${cep}`)
+    .then(res => res = res.json())
+    dadosCep(resultadoCep)
+}
+
+async function buscarCNPJ(cnpj) {
+    const resultadoCNPJ = await fetch(`https://kitana.opencnpj.com/cnpj/${cnpj}`)
+    .then(res => res = res.json())
+    dadosCNPJ(resultadoCNPJ)
+}
+
+function dadosCNPJ(dados) {
+    razao.value = dados.data.razaoSocial || ''
+    cep.value = dados.data.cep || ''
+    rua.value = dados.data.logradouro || ''
+    cidade.value = dados.data.municipio || ''
+    bairro.value = dados.data.bairro || ''
+    uf.value = dados.data.uf || ''
+
+    telFixo.value = 
+    String(dados.data.telefone).slice(0, 9) 
+    + "-" + 
+    String(dados.data.telefone).slice(9) || ''
+    
+    email01.value = dados.data.email || ''
 }
 
 function dadosCep(dados) {
-    
-    if(dados.code == 'invalid' || dados.code == 'not_found') {
-        rua.value = ''
-        cidade.value = ''
-        bairro.value = ''
-        uf.value = ''
-
-        cep.reportValidity()
-        return
-    }
-
-    rua.value = dados.address
-    cidade.value = dados.city
-    bairro.value = dados.district
-    uf.value = dados.state
+    rua.value = dados.address || ''
+    cidade.value = dados.city || ''
+    bairro.value = dados.district || ''
+    uf.value = dados.state || ''
 }
+
+cnpj.addEventListener('blur', () => {
+    buscarCNPJ(cnpj.value.replaceAll('.', '').replace('/', '').replace('-', ''))
+})
 
 cep.addEventListener('blur', () => {
     buscarCep(cep.value)
