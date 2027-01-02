@@ -82,6 +82,11 @@ td {
     &.nome-td{width: 85%;}
 }
 
+.modal-footer {
+    display: flex;
+    justify-content: space-between;
+}
+
 
 /*botão toogle*/
 @media (max-width: 415px) {

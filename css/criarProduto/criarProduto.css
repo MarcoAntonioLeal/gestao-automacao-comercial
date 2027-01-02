@@ -172,4 +172,7 @@ input#descricao {min-width: 60%;}
     #obsProduto {min-width: 100%;}
 }
 
-@media (max-width: 350px) {#grupo {width: 10rem;}}
+@media (max-width: 350px) {
+    .codigo-e-status {gap: 1rem;}
+    #grupo {width: 10rem;}
+}
