@@ -12,6 +12,13 @@ inputGrupos.addEventListener('change', () => {
     }
 })
 
+// -- manter btn toogle com menu sempre fechado -- //
+const modalGrupo = document.querySelector('#staticGrupo')
+const menuGrupo = document.querySelector('#menuGrupo')
+
+modalGrupo.addEventListener('hidden.bs.modal', () => {
+    menuGrupo.classList.remove('show')
+})
 
 // -- menu grupo -- //
 function add_disabled(...btns) {

@@ -1,5 +1,13 @@
 /*---------------- Para unidade de venda ---------------*/
 
+// -- manter btn toogle com menu sempre fechado -- //
+const modalUnVd = document.querySelector('#staticUnVd')
+const menuUnVd = document.querySelector('#menuUnVd')
+
+modalUnVd.addEventListener('hidden.bs.modal', () => {
+    menuUnVd.classList.remove('show')
+})
+
 // -- menu unidade de venda -- //
 const btnNovaUnVd = document.querySelector('.btn-nova-unVd')
 const btnCancelarUnVd = document.querySelector('.btn-cancelar-unVd')
